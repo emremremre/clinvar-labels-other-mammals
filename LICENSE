@@ -1,0 +1,12 @@
+The plan, code, design files, outputs and figure in this package are licensed under
+CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), the licence of the public
+registration at https://osf.io/ujcxy.
+
+Copyright (c) 2026 Emre Öktem
+
+The material is provided as is, without warranty of any kind.
+
+Source data are not part of this package and keep their own terms: ClinVar (NCBI),
+TOGA alignments (Senckenberg), MaveDB score sets, and the predictor and frequency
+values delivered by the Ensembl Variant Effect Predictor. The file veri/BLOSUM62.txt
+is the public NCBI matrix.

@@ -1,0 +1,19 @@
+exposed=0 n=32989 genes=2645
+  cohort1 22491 (68.2%) | P ['allele', 'cohort', 'gene', 'pos', 'ref', 'alt', 'offset', 'codon_ok', 'cpg', 'n_species', 'n_disease', 'n_disease_any', 'n_primate', 'n_orders', 'primate_class', 'n_other_species', 'n_other_letters', 'orders', 'stars', 'nsub', 'nm', 'chrom', 'start', 'cref', 'calt', 'year', 'exac', 'n_nonref', 'exposed', 'grey', 'blosum', 'aln', 'stratum', 'alphamissense', 'revel', 'splice', 'gnomad_af', 'f']
+  no star 12980 (39.3%) | 1 star 16255 (49.3%) | 2+ 3754 (11.4%) | no date 2075 (6.3%) | one submitter 24832 (75.3%)
+  median species any non-human residue 0.0 [0.0, 0.0] | 100+ 454 (1.4%) | third residue in 2+ 3883 (11.8%)
+  in gnomAD 13496 (40.9%) | AF>=1e-5 5451 (16.5%) | AF>=1e-4 893 (2.7%) | AM median 0.9537 AM n 32075 | REVEL median 0.877
+  blosum mean -1.1 CpG 6509 (19.7%) species reading site median 393.0 | disease residue species median 0.0 [0.0, 0.0] orders2+ 0 (0.0%) primate 0 (0.0%)
+exposed=1 n=842 genes=487
+  cohort1 625 (74.2%) | P 
+  no star 474 (56.3%) | 1 star 305 (36.2%) | 2+ 63 (7.5%) | no date 95 (11.3%) | one submitter 674 (80.0%)
+  median species any non-human residue 25.5 [7.0, 75.75] | 100+ 174 (20.7%) | third residue in 2+ 570 (67.7%)
+  in gnomAD 652 (77.4%) | AF>=1e-5 459 (54.5%) | AF>=1e-4 165 (19.6%) | AM median 0.1084 AM n 825 | REVEL median 0.428
+  blosum mean -0.06 CpG 331 (39.3%) species reading site median 384.0 | disease residue species median 6.0 [3.0, 21.0] orders2+ 582 (69.1%) primate 262 (31.1%)
+f               BLB    PLP   VUS  conflicting
+cohort exposed                               
+1      0         52  17941  1463         2496
+       1         23    293   134          157
+2      0          4   8846   354         1204
+       1          1    135    29           52
+33184

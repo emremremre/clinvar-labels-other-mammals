@@ -1,0 +1,48 @@
+Registered: Public registration: https://osf.io/ujcxy
+Registered: 2026-12-15T06:38:13Z (public, accepted; seen public without login at 2026-12-15T06:44:27Z)
+Submitted from Emre Oktem's OSF account by Claude at his request; he approved it himself by e-mail.
+Both files on OSF were downloaded without login and their SHA-256 values match this folder. Checked before the follow-up labels were downloaded and before the real analysis.
+Follow-up class by cohort:
+allele  BLB    PLP   VUS  conflicting  gone  none  other
+cohort                                                  
+1        83  18576  1673         2756   204     3    364
+2         8   9128   396         1291    47     3     40
+H1, labels
+MAIN H1: label weakened, disease residue normal in 2+ species      OR  2.02 (95% CI 1.63- 2.50; 90% CI 1.69- 2.42) p=8.6e-11  events 5490, non-events 21257, genes 1349
+  cohort 1 only                                                    OR  2.13 (95% CI 1.64- 2.77; 90% CI 1.71- 2.66) p=1.4e-08  events 4015, non-events 14704, genes 1194
+  cohort 2 only                                                    OR  1.79 (95% CI 1.22- 2.65; 90% CI 1.29- 2.49) p=0.0033  events 1475, non-events 6553, genes 612
+H1, secondary and sensitivity
+  evidence model (adjusted for third residues only)                OR  2.49 (95% CI 2.03- 3.04; 90% CI 2.10- 2.94) p=6.3e-19  events 5490, non-events 21257, genes 1349
+  no covariates (gene strata only)                                 OR  3.72 (95% CI 3.11- 4.44; 90% CI 3.20- 4.32) p=2.2e-47  events 1429, non-events 5086, genes 319
+  + gnomAD frequency                                               OR  1.56 (95% CI 1.24- 1.97; 90% CI 1.29- 1.90) p=0.00016  events 5497, non-events 21310, genes 1352
+  main model, variants with AlphaMissense                          OR  2.02 (95% CI 1.63- 2.51; 90% CI 1.69- 2.43) p=1.6e-10  events 5382, non-events 20686, genes 1318
+  + gnomAD frequency + AlphaMissense                               OR  1.32 (95% CI 1.04- 1.67; 90% CI 1.08- 1.61) p=0.022  events 5391, non-events 20837, genes 1323
+  + gnomAD frequency + REVEL                                       OR  1.51 (95% CI 1.20- 1.90; 90% CI 1.24- 1.83) p=0.00052  events 4595, non-events 17834, genes 1156
+  without splice-region variants                                   OR  2.07 (95% CI 1.66- 2.58; 90% CI 1.72- 2.49) p=1.5e-10  events 5184, non-events 19832, genes 1307
+  sites where a third residue is normal in 2+ species              OR  1.78 (95% CI 1.29- 2.46; 90% CI 1.36- 2.33) p=0.00046  events 856, non-events 1607, genes 347
+  exposure: 1+ species                                             OR  1.67 (95% CI 1.40- 1.98; 90% CI 1.44- 1.92) p=5.4e-09  events 5710, non-events 21832, genes 1380
+  exposure: 5+ species (1-4 left out)                              OR  2.05 (95% CI 1.54- 2.74; 90% CI 1.61- 2.61) p=1.1e-06  events 5353, non-events 20971, genes 1329
+  exposure in 2+ mammalian orders (others left out)                OR  2.14 (95% CI 1.65- 2.77; 90% CI 1.72- 2.66) p=9.3e-09  events 5388, non-events 21014, genes 1333
+  baseline review status 1+ star                                   OR  1.76 (95% CI 1.28- 2.44; 90% CI 1.34- 2.32) p=0.0006  events 3186, non-events 12661, genes 785
+  record removed or other class counted as weakened                OR  1.99 (95% CI 1.62- 2.44; 90% CI 1.67- 2.36) p=5e-11  events 6094, non-events 21428, genes 1379
+  strict outcome: uncertain or benign (conflicting left out)       OR  2.31 (95% CI 1.73- 3.09; 90% CI 1.81- 2.95) p=1.4e-08  events 1852, non-events 13213, genes 798
+  without the five genes with most variants                        OR  2.13 (95% CI 1.72- 2.63; 90% CI 1.78- 2.54) p=2.2e-12  events 5099, non-events 19065, genes 1344
+H2, distance
+  normal in a primate                                              OR  2.14 (95% CI 1.45- 3.16; 90% CI 1.54- 2.97) p=0.00013
+  normal only outside primates                                     OR  1.98 (95% CI 1.54- 2.54; 90% CI 1.60- 2.44) p=9.7e-08
+  ratio primate / non-primate                                      OR  1.08 (95% CI 0.69- 1.71; 90% CI 0.74- 1.59) p=0.73
+
+H3, laboratory
+MAIN H3: laboratory score, disease residue normal in 2+ species    +0.64 SD (95% CI +0.09 to +1.18; 90% CI +0.19 to +1.08) p=0.026  exposed 51, not exposed 2841, genes 69 (16 with both groups), largest share of one gene 19%, df 10.7
+ANCHOR: difference in share with a normal-like score               +0.17    (95% CI -0.12 to +0.46; 90% CI -0.05 to +0.40) p=0.19  exposed 38, not exposed 2126, genes 27 (9 with both groups), largest share of one gene 30%, df 5.5
+H3, secondary and sensitivity
+  evidence model (adjusted for third residues only)                +0.72 SD (95% CI +0.17 to +1.27; 90% CI +0.27 to +1.17) p=0.015  exposed 51, not exposed 2841, genes 69 (16 with both groups), largest share of one gene 20%, df 10.3
+  no covariates (gene effects only)                                +1.05 SD (95% CI +0.52 to +1.58; 90% CI +0.62 to +1.48) p=0.0014  exposed 51, not exposed 2841, genes 69 (16 with both groups), largest share of one gene 20%, df 9.8
+  no gene weights                                                  +0.50 SD (95% CI -0.38 to +1.37; 90% CI -0.17 to +1.16) p=0.19  exposed 51, not exposed 2841, genes 69 (16 with both groups), largest share of one gene 43%, df 3.7
+  cohort 1 only                                                    +0.58 SD (95% CI +0.01 to +1.15; 90% CI +0.12 to +1.04) p=0.046  exposed 41, not exposed 2245, genes 63 (13 with both groups), largest share of one gene 23%, df 8.2
+  genes with loss of function as the only known mechanism          +0.54 SD (95% CI -0.30 to +1.37; 90% CI -0.13 to +1.20) p=0.17  exposed 41, not exposed 1713, genes 42 (11 with both groups), largest share of one gene 26%, df 6.5
+  without LDLR (gene with most exposed variants)                   +0.75 SD (95% CI +0.14 to +1.35; 90% CI +0.25 to +1.24) p=0.019  exposed 28, not exposed 2212, genes 68 (15 with both groups), largest share of one gene 12%, df 12.2
+  sites where a third residue is normal in 2+ species              +0.82 SD (95% CI -0.00 to +1.65; 90% CI +0.16 to +1.49) p=0.051  exposed 30, not exposed 389, genes 30 (12 with both groups), largest share of one gene 25%, df 7.8
+  normal-like share, genes with an exposed variant: exposed 75%, not exposed 40%
+
+DECISION  H1 HIGHER (Holm p 1.7e-10) | H3 HIGHER (Holm p 0.026) | more normal-like scores: not shown  ->  WEAKER LABELS AND LESS DAMAGE, compatible with mislabelling or with milder true disease variants

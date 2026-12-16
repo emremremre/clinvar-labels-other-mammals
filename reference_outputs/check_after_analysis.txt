@@ -1,0 +1,61 @@
+labels, separate reader agrees: 100.000%
+raw CLNSIG values behind each class:
+   PLP [('Pathogenic', 11908), ('Likely_pathogenic', 8839), ('Pathogenic/Likely_pathogenic', 6871), ('Pathogenic|drug_response', 31), ('Pathogenic|other', 12), ('Likely_pathogenic/Likely_risk_allele', 10)]
+   VUS [('Uncertain_significance', 2062), ('Uncertain_significance/Uncertain_risk_allele', 3), ('Uncertain_significance|drug_response', 3), ('Uncertain_significance|Affects', 1)]
+   conflicting [('Conflicting_classifications_of_pathogenicity', 4039), ('Conflicting_classifications_of_pathogenicity|other', 4), ('Conflicting_classifications_of_pathogenicity|risk_factor', 2), ('Conflicting_classifications_of_pathogenicity|other|risk_factor', 1), ('Conflicting_classifications_of_pathogenicity|drug_response', 1)]
+   BLB [('Likely_benign', 36), ('Benign', 29), ('Benign/Likely_benign', 25), ('Benign/Likely_benign|other', 1)]
+   other [('not_provided', 340), ('no_classifications_from_unflagged_records', 32), ('drug_response', 13), ('Likely_risk_allele', 6), ('risk_factor', 5), ('no_classification_for_the_single_variant', 3)]
+   none [('', 6)]
+gene symbol in follow-up record contains the gene of the design: 99.59%
+H1 conditional ML: OR 2.02 (1.64-2.50), events 5500, non-events 21411 (model-based SE)
+H3 WLS: raw difference +0.139 percentile units, residual SD 0.220, +0.64 SD
+   leaving out one exposed gene at a time: lowest 0.52 highest 0.77
+ANCHOR WLS: +0.17
+DESCRIPTIVE labels, counts
+f        BLB    PLP   VUS  conflicting  gone  none  other
+exposed                                                  
+0         56  26787  1817         3700   238     6    385
+1         24    428   163          209     8     0     10
+f         PLP   VUS  BLB  conflicting
+exposed                              
+0        82.8   5.6  0.2         11.4
+1        51.9  19.8  2.9         25.4
+cohort 1
+f         PLP   VUS  BLB  conflicting
+exposed                              
+0        81.7   6.7  0.2         11.4
+1        48.3  22.1  3.8         25.9
+cohort 2
+f         PLP   VUS  BLB  conflicting
+exposed                              
+0        85.0   3.4  0.0         11.6
+1        62.2  13.4  0.5         24.0
+DESCRIPTIVE laboratory: mean percentile by gene
+           n     score       normal       n_normal    
+exposed    0   1     0     1      0     1        0   1
+gene                                                  
+ADSL      15   2  0.46  0.76    NaN   NaN        0   0
+AGXT      80   2  0.29  0.65   0.13  0.50       80   2
+BRCA1     62   1  0.13  0.68    NaN   NaN        0   0
+CBS       36   1  0.47  0.53   0.35  0.00       36   1
+F9        94   4  0.41  0.66   0.38  1.00       94   4
+HMBS      36   1  0.37  0.78   0.31  1.00       36   1
+KCNH2    164   2  0.20  0.65   0.14  1.00      164   2
+LDLR     629  23  0.36  0.53   0.52  0.80      629  23
+MSH2      71   3  0.16  0.71    NaN   NaN        0   0
+MTHFR     43   3  0.42  0.31   0.41  0.25       43   3
+OTC      179   4  0.29  0.46    NaN   NaN        0   0
+PRKN      14   1  0.31  0.45    NaN   NaN        0   0
+PROP1      6   1  0.58  0.37    NaN   NaN        0   0
+PTEN     124   1  0.30  0.27   0.35  0.33      108   1
+TYR       51   1  0.35  0.69   0.37  1.00       51   1
+UBE3A      1   1  0.03  0.85    NaN   NaN        0   0
+normal range, genes with an exposed variant: {0: {'sum': 492.25, 'count': 1241}, 1: {'sum': 28.583333333333332, 'count': 38}}
+laboratory variants by follow-up label:
+              size  mean
+exposed weak            
+0       0.0   2329  0.29
+        1.0    507  0.37
+1       0.0     29  0.56
+        1.0     22  0.55
+median species with the disease residue, exposed: 6

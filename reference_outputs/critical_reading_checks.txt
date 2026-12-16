@@ -1,0 +1,129 @@
+Cohort 2: class of the same allele in January 2018
+allele
+not in file                                     9485
+not provided                                     354
+Conflicting interpretations of pathogenicity     333
+Uncertain significance                           310
+Pathogenic                                       143
+Likely pathogenic                                 30
+Pathogenic/Likely pathogenic                      22
+-                                                 20
+
+Baseline base, column %, with share weakened
+exposed                          0     1  weak% 0  weak% 1
+base                                                      
+Likely pathogenic             40.0  36.5     22.9     52.2
+Pathogenic                    52.9  57.4     14.0     48.6
+Pathogenic/Likely pathogenic   7.1   6.1      9.5     18.0
+
+Baseline method, column %, with share weakened
+exposed              0     1  weak% 0  weak% 1
+method                                        
+clinical testing  60.3  43.4     16.3     42.7
+literature only   28.6  35.6     17.0     51.2
+other             11.0  21.0     22.6     53.8
+
+Only P/LP submitter at baseline, column %
+exposed                                                0     1  weak% 0  weak% 1
+who                                                                             
+Ambry Genetics                                       2.1   0.4     19.2     33.3
+CeGaT Praxis fuer Humangenetik Tuebingen             1.1   1.0     23.2     75.0
+GeneDx                                              12.7   7.6     27.8     55.6
+GeneReviews                                          1.9   2.5     34.3     81.0
+Genetic Services Laboratory, University of Chicago   1.6   1.0     18.7     87.5
+Invitae                                              6.0   2.7      7.3     13.6
+Mendelics                                            1.3   0.6     24.9     80.0
+OMIM                                                21.0  27.5     15.8     51.1
+other single                                        31.9  41.3     19.7     52.9
+several                                             20.4  15.4      8.4     21.3
+
+Species with any residue other than the human one (n_nonref), main analysis
+exposed       0    1  weak% 0  weak% 1
+n_nonref                              
+0         26153    0     15.8      NaN
+1          2191    0     19.5      NaN
+2-4        1309  136     23.5     44.9
+5-19       1291  233     23.5     42.9
+20-99       971  285     28.2     48.1
+100+        445  170     31.0     57.6
+Table 2 of version 2: weakened labels and all labels by site variability
+                   sum   size   mean
+n_nonref exposed                    
+0-1      0        4550  28344  0.161
+2-4      0         307   1309  0.235
+         1          61    136  0.449
+5-19     0         304   1291  0.235
+         1         100    233  0.429
+20-99    0         274    971  0.282
+         1         137    285  0.481
+100+     0         138    445  0.310
+         1          98    170  0.576
+comparison labels at sites where no species differs, %: 80.8
+
+LABELS (registered model unless stated)
+registered main model                                              OR  2.02 (95% CI 1.63- 2.50; 90% CI 1.69- 2.42) p=8.6e-11  events 5490, non-events 21257, genes 1349 | exposed in an informative stratum 625, exposed with a direct exposed/comparison pair 604 of 824
++ finer site variability                                           OR  2.03 (95% CI 1.64- 2.52; 90% CI 1.70- 2.43) p=9.4e-11  events 5490, non-events 21257, genes 1349 | exposed in an informative stratum 625, exposed with a direct exposed/comparison pair 604 of 824
+only sites with 2+ species differing, both groups                  OR  1.84 (95% CI 1.43- 2.36; 90% CI 1.49- 2.27) p=2.3e-06  events 978, non-events 1848, genes 378 | exposed in an informative stratum 463, exposed with a direct exposed/comparison pair 419 of 824
+  same + finer site variability                                    OR  1.85 (95% CI 1.43- 2.39; 90% CI 1.49- 2.29) p=3.3e-06  events 978, non-events 1848, genes 378 | exposed in an informative stratum 463, exposed with a direct exposed/comparison pair 419 of 824
+  same, strata also matched on variability class                   OR  2.11 (95% CI 1.55- 2.86; 90% CI 1.63- 2.73) p=1.7e-06  events 671, non-events 1044, genes 247 | exposed in an informative stratum 285, exposed with a direct exposed/comparison pair 242 of 824
++ baseline class (P, LP, P/LP)                                     OR  1.99 (95% CI 1.61- 2.46; 90% CI 1.67- 2.38) p=1.7e-10  events 5492, non-events 21281, genes 1350 | exposed in an informative stratum 625, exposed with a direct exposed/comparison pair 604 of 824
++ collection method and largest submitters                         OR  1.94 (95% CI 1.56- 2.42; 90% CI 1.62- 2.34) p=2.9e-09  events 5492, non-events 21308, genes 1350 | exposed in an informative stratum 625, exposed with a direct exposed/comparison pair 604 of 824
++ number of species aligned                                        OR  2.02 (95% CI 1.63- 2.50; 90% CI 1.69- 2.41) p=7.5e-11  events 5499, non-events 21379, genes 1354 | exposed in an informative stratum 625, exposed with a direct exposed/comparison pair 604 of 824
+all of these, all sites                                            OR  1.94 (95% CI 1.56- 2.42; 90% CI 1.62- 2.33) p=2.6e-09  events 5499, non-events 21388, genes 1354 | exposed in an informative stratum 625, exposed with a direct exposed/comparison pair 604 of 824
+all of these, sites with 2+ species differing                      OR  1.85 (95% CI 1.42- 2.40; 90% CI 1.48- 2.30) p=4.2e-06  events 979, non-events 1850, genes 378 | exposed in an informative stratum 463, exposed with a direct exposed/comparison pair 419 of 824
+  same, + gnomAD frequency                                         OR  1.39 (95% CI 1.02- 1.90; 90% CI 1.07- 1.81) p=0.038  events 979, non-events 1850, genes 378 | exposed in an informative stratum 463, exposed with a direct exposed/comparison pair 419 of 824
+  same, + gnomAD frequency + AlphaMissense                         OR  1.11 (95% CI 0.80- 1.54; 90% CI 0.85- 1.46) p=0.52  events 966, non-events 1826, genes 371 | exposed in an informative stratum 458, exposed with a direct exposed/comparison pair 414 of 807
+  where the estimate with frequency and AlphaMissense changes
+  registered: frequency + AlphaMissense                            OR  1.32 (95% CI 1.04- 1.67; 90% CI 1.08- 1.61) p=0.022  events 5391, non-events 20837, genes 1323 | exposed in an informative stratum 615, exposed with a direct exposed/comparison pair 593 of 807
+  + all new covariates, all sites                                  OR  1.26 (95% CI 0.98- 1.61; 90% CI 1.02- 1.54) p=0.071  events 5391, non-events 20838, genes 1323 | exposed in an informative stratum 615, exposed with a direct exposed/comparison pair 593 of 807
+  registered covariates, 2+ species sites                          OR  1.13 (95% CI 0.84- 1.53; 90% CI 0.88- 1.45) p=0.43  events 966, non-events 1826, genes 371 | exposed in an informative stratum 458, exposed with a direct exposed/comparison pair 414 of 807
+  registered covariates + finer variability, 2+ species sites      OR  1.13 (95% CI 0.83- 1.54; 90% CI 0.87- 1.46) p=0.45  events 966, non-events 1826, genes 371 | exposed in an informative stratum 458, exposed with a direct exposed/comparison pair 414 of 807
+  2+ species sites, AlphaMissense without frequency                OR  1.47 (95% CI 1.12- 1.92; 90% CI 1.17- 1.84) p=0.0049  events 966, non-events 1826, genes 371 | exposed in an informative stratum 458, exposed with a direct exposed/comparison pair 414 of 807
+  2+ species sites, frequency only                                 OR  1.38 (95% CI 1.03- 1.86; 90% CI 1.08- 1.77) p=0.031  events 979, non-events 1849, genes 378 | exposed in an informative stratum 463, exposed with a direct exposed/comparison pair 419 of 824
+  2+ orders, 2+ species sites, frequency + AlphaMissense           OR  1.20 (95% CI 0.83- 1.75; 90% CI 0.88- 1.64) p=0.33  events 889, non-events 1690, genes 348 | exposed in an informative stratum 305, exposed with a direct exposed/comparison pair 285 of 558
+baseline Pathogenic only                                           OR  2.29 (95% CI 1.69- 3.09; 90% CI 1.78- 2.95) p=6.8e-08  events 2244, non-events 8993, genes 934 | exposed in an informative stratum 319, exposed with a direct exposed/comparison pair 303 of 473
+baseline Likely pathogenic only                                    OR  1.72 (95% CI 1.19- 2.48; 90% CI 1.26- 2.34) p=0.0038  events 2688, non-events 7119, genes 716 | exposed in an informative stratum 206, exposed with a direct exposed/comparison pair 204 of 301
+a clinical testing submission at baseline                          OR  2.25 (95% CI 1.62- 3.13; 90% CI 1.71- 2.97) p=1.2e-06  events 2999, non-events 12542, genes 762 | exposed in an informative stratum 254, exposed with a direct exposed/comparison pair 245 of 358
+literature-only submissions at baseline                            OR  2.45 (95% CI 1.61- 3.71; 90% CI 1.73- 3.47) p=2.5e-05  events 1388, non-events 4091, genes 736 | exposed in an informative stratum 174, exposed with a direct exposed/comparison pair 162 of 293
+cohort 2 without alleles present in January 2018                   OR  1.81 (95% CI 1.20- 2.71; 90% CI 1.28- 2.54) p=0.0043  events 1336, non-events 5604, genes 599 | exposed in an informative stratum 138, exposed with a direct exposed/comparison pair 136 of 186
+2+ orders, sites with 2+ species differing                         OR  2.09 (95% CI 1.53- 2.86; 90% CI 1.61- 2.72) p=4.3e-06  events 900, non-events 1710, genes 354 | exposed in an informative stratum 309, exposed with a direct exposed/comparison pair 289 of 567
+uncertain or benign only, all covariates, 2+ species sites         OR  2.40 (95% CI 1.63- 3.54; 90% CI 1.73- 3.32) p=9.9e-06  events 394, non-events 1086, genes 191 | exposed in an informative stratum 230, exposed with a direct exposed/comparison pair 213 of 615
+
+LABORATORY
+damage score: registered                                           +0.64 (95% CI +0.09 to +1.18; 90% CI +0.19 to +1.08) p=0.026 exposed 51, other 2841, genes 69 (16), df 10.7
+damage score: sites with 2+ species differing                      +0.59 (95% CI +0.02 to +1.16; 90% CI +0.13 to +1.05) p=0.043 exposed 50, other 413, genes 32 (15), df 9.7
+damage score: without splice-region variants                       +0.64 (95% CI +0.09 to +1.20; 90% CI +0.19 to +1.10) p=0.028 exposed 47, other 2703, genes 69 (15), df 9.7
+damage score: 2+ orders                                            +0.79 (95% CI +0.11 to +1.48; 90% CI +0.24 to +1.34) p=0.03 exposed 36, other 2841, genes 69 (11), df 6.6
+normal share: registered                                           +0.17 (95% CI -0.12 to +0.46; 90% CI -0.05 to +0.40) p=0.19 exposed 38, other 2126, genes 27 (9), df 5.5
+normal share: sites with 2+ species differing                      +0.13 (95% CI -0.16 to +0.42; 90% CI -0.10 to +0.35) p=0.3 exposed 38, other 328, genes 20 (9), df 5.1
+normal share: without splice-region variants                       +0.17 (95% CI -0.16 to +0.50; 90% CI -0.09 to +0.43) p=0.23 exposed 35, other 2044, genes 27 (8), df 4.7
+normal share: 2+ orders                                            +0.25 (95% CI -0.23 to +0.72; 90% CI -0.10 to +0.59) p=0.2 exposed 28, other 2126, genes 27 (6), df 3.0
+damage score in the variants of the anchor                         +0.44 (95% CI -0.25 to +1.13; 90% CI -0.10 to +0.98) p=0.16 exposed 38, other 2126, genes 27 (9), df 5.5
+normal share, exposed=1: n 38, mean 75.2%, values 1 25, 0 5, between 8
+normal share, exposed=0: n 1241, mean 39.7%, values 1 303, 0 534, between 404
+
+Laboratory score by later label (genes with an exposed variant; score 0 most, 1 least damaging)
+              size  mean  median
+exposed weak                    
+0       0     1302  0.30    0.24
+        1      303  0.38    0.36
+1       0       30  0.57    0.59
+        1       22  0.55    0.55
+              count  mean
+exposed weak             
+0       0       972  0.37
+        1       269  0.50
+1       0        19  0.78
+        1        19  0.73
+the variants of the main laboratory test, residue found in other mammals, by later label
+             size   mean  median
+c                               
+PLP            29  0.564   0.572
+VUS            13  0.538   0.519
+conflicting     9  0.558   0.556
+      size   mean  median
+weak                     
+0       29  0.564   0.572
+1       22  0.546   0.553
+damage score, labels kept in 2025 only                             +0.73 (95% CI +0.12 to +1.34; 90% CI +0.24 to +1.22) p=0.023 exposed 29, other 2325, genes 65 (14), df 9.6
+damage score, labels weakened only                                 +0.11 (95% CI -1.08 to +1.30; 90% CI -0.80 to +1.01) p=0.81 exposed 21, other 493, genes 32 (6), df 3.7

@@ -1,0 +1,597 @@
+gene,urn,study,n_variants,lof_only,licence,title,reason
+ABL1,urn:mavedb:00000676-a-1,00000676,1141,0,CC0,ABL1 SH3 domain domainome 1.0,no recorded loss-of-function mechanism
+ADSL,urn:mavedb:00001257-a-1,00001257,9422,0,CC0,ADSL High Expression (Dox+),part of a combined set
+ADSL,urn:mavedb:00001257-a-2,00001257,9422,0,CC0,"ADSL High Expression (Dox-, Control)",part of a combined set
+ADSL,urn:mavedb:00001257-a-3,00001257,9022,0,CC0,ADSL Low Expression (Dox+),part of a combined set
+ADSL,urn:mavedb:00001257-a-4,00001257,9022,0,CC0,"ADSL Low Expression (Dox-, Control)",part of a combined set
+AIRE,urn:mavedb:00001255-a-1,00001255,10837,1,CC0,AIRE variant functional scores from an insulin promoter-GFP reporter assay in HEK293 cells,not a plain missense assay
+AIRE,urn:mavedb:00001255-a-2,00001255,10837,1,CC0,"A deep mutational scan for missense variants of the human autoimmune regulator (AIRE) gene, assessed using an insulin promoter-GFP reporter ",not a plain missense assay
+ALDOB,urn:mavedb:00000006-a-1,00000006,777,0,CC0,Trivariate regression scores for ALDOB,not protein coding
+ALX4,urn:mavedb:00000324-a-1,00000324,1726,1,CC0,ALX4 trypsin digestion,part of a combined set
+ALX4,urn:mavedb:00000324-a-2,00000324,1726,1,CC0,ALX4 chymotrypsin digestion,part of a combined set
+APP,urn:mavedb:00000058-a-1,00000058,2162,0,CC0,Amino acid scores for Aβ42 variants,not a plain missense assay
+APP,urn:mavedb:00000113-a-1,00000113,37,0,CC0,Single amino acid deletions,not a plain missense assay
+APP,urn:mavedb:00000113-a-2,00000113,763,0,CC0,Single amino acid insertions,not a plain missense assay
+APP,urn:mavedb:00000113-a-3,00000113,751,0,CC0,Single amino acid substitutions,not a plain missense assay
+ASPA,urn:mavedb:00000657-b-1,00000657,6156,1,CC0,Aspartoacylase (ASPA) cellular toxicity,not a plain missense assay
+ATP7B,urn:mavedb:00000360-a-1,00000360,1444,0,CC0,ATP7B trypsin digestion,part of a combined set
+ATP7B,urn:mavedb:00000360-a-2,00000360,1444,0,CC0,ATP7B chymotrypsin digestion,part of a combined set
+BAP1,urn:mavedb:00000662-a-2,00000662,620,0,CC BY 4.0,BAP1 SGE Exon 1,part of a combined set
+BAP1,urn:mavedb:00000662-b-1,00000662,357,0,CC BY 4.0,BAP1 SGE Exon 2,part of a combined set
+BAP1,urn:mavedb:00000662-c-1,00000662,518,0,CC BY 4.0,BAP1 SGE Exon 3,part of a combined set
+BAP1,urn:mavedb:00000662-d-1,00000662,1063,0,CC BY 4.0,BAP1 SGE Exon 4,part of a combined set
+BAP1,urn:mavedb:00000662-e-1,00000662,1029,0,CC BY 4.0,BAP1 SGE Exon 5,part of a combined set
+BAP1,urn:mavedb:00000662-f-1,00000662,608,0,CC BY 4.0,BAP1 SGE Exon 6,part of a combined set
+BAP1,urn:mavedb:00000662-g-1,00000662,1137,0,CC BY 4.0,BAP1 SGE Exon 7,part of a combined set
+BAP1,urn:mavedb:00000662-h-1,00000662,656,0,CC BY 4.0,BAP1 SGE Exon 8,part of a combined set
+BAP1,urn:mavedb:00000662-i-1,00000662,1401,0,CC BY 4.0,BAP1 SGE Exon 11,part of a combined set
+BAP1,urn:mavedb:00000662-j-1,00000662,1045,0,CC BY 4.0,BAP1 SGE Exon 9,part of a combined set
+BAP1,urn:mavedb:00000662-k-1,00000662,1149,0,CC BY 4.0,BAP1 SGE Exon 10,part of a combined set
+BAP1,urn:mavedb:00000662-l-1,00000662,1185,0,CC BY 4.0,BAP1 SGE Exon 12,part of a combined set
+BAP1,urn:mavedb:00000662-m-1,00000662,1599,0,CC BY 4.0,BAP1 SGE Exon 13,part of a combined set
+BAP1,urn:mavedb:00000662-n-1,00000662,1199,0,CC BY 4.0,BAP1 SGE Exon 14,part of a combined set
+BAP1,urn:mavedb:00000662-o-1,00000662,819,0,CC BY 4.0,BAP1 SGE Exon 15,part of a combined set
+BAP1,urn:mavedb:00000662-p-1,00000662,690,0,CC BY 4.0,BAP1 SGE Exon 16,part of a combined set
+BAP1,urn:mavedb:00000662-q-1,00000662,1341,0,CC BY 4.0,BAP1 SGE Exon 17,part of a combined set
+BAP1,urn:mavedb:00000662-r-1,00000662,1691,0,CC BY 4.0,BAP1 SGE additional variant scores,part of a combined set
+BCL11A,urn:mavedb:00000014-a-1,00000014,2062,1,CC0,Saturation mutagenesis MPRA of BCL11A enhancer,not protein coding
+BRAF,urn:mavedb:00000091-a-1,00000091,73,0,CC0,BRAF resistance to vemurafenib,gain-of-function or drug assay
+BRAF,urn:mavedb:00000708-a-1,00000708,1521,0,CC0,BRAF Raf-like Ras-binding domain domainome 1.0,no recorded loss-of-function mechanism
+BRAF,urn:mavedb:00001313-a-1,00001313,8606,0,CC0,SOS2 abundance — DMSO,several targets
+BRAF,urn:mavedb:00001313-c-1,00001313,11107,0,CC0,SOS2 activity — baseline,several targets
+BRAF,urn:mavedb:00001314-0-1,00001314,6857,0,CC0,ARAF abundance — DMSO (standardized),several targets
+BRAF,urn:mavedb:00001314-d-1,00001314,5839,0,CC0,ARAF (N-terminal construct) abundance — HSP90i,several targets
+BRAF,urn:mavedb:00001315-0-1,00001315,15618,0,CC0,BRAF abundance — SOS1 activation (standardized),gain-of-function or drug assay
+BRAF,urn:mavedb:00001315-0-2,00001315,15704,0,CC0,BRAF abundance — HSP90i (standardized),no recorded loss-of-function mechanism
+BRAF,urn:mavedb:00001315-0-3,00001315,15393,0,CC0,BRAF abundance — baseline (standardized),no recorded loss-of-function mechanism
+BRAF,urn:mavedb:00001315-0-4,00001315,16219,0,CC0,BRAF activity — baseline (standardized),no recorded loss-of-function mechanism
+BRAF,urn:mavedb:00001315-a-1,00001315,7400,0,CC0,BRAF (C-terminal construct) abundance — SOS1 activation,gain-of-function or drug assay
+BRAF,urn:mavedb:00001315-b-1,00001315,7433,0,CC0,BRAF (C-terminal construct) abundance — HSP90i,no recorded loss-of-function mechanism
+BRAF,urn:mavedb:00001315-c-1,00001315,7438,0,CC0,BRAF (C-terminal construct) abundance — baseline,no recorded loss-of-function mechanism
+BRAF,urn:mavedb:00001315-d-1,00001315,7496,0,CC0,BRAF (C-terminal construct) activity — baseline,no recorded loss-of-function mechanism
+BRAF,urn:mavedb:00001315-e-1,00001315,8219,0,CC0,BRAF (N-terminal construct) abundance — SOS1 activation,gain-of-function or drug assay
+BRAF,urn:mavedb:00001315-f-1,00001315,8272,0,CC0,BRAF (N-terminal construct) abundance — HSP90i,no recorded loss-of-function mechanism
+BRAF,urn:mavedb:00001315-g-1,00001315,7956,0,CC0,BRAF (N-terminal construct) abundance — baseline,no recorded loss-of-function mechanism
+BRAF,urn:mavedb:00001315-h-1,00001315,8724,0,CC0,BRAF (N-terminal construct) activity — baseline,no recorded loss-of-function mechanism
+BRAF,urn:mavedb:00001317-b-1,00001317,9862,0,CC0,KSR1 (C-terminal construct) activity — baseline,several targets
+BRCA1,urn:mavedb:00000093-a-1,00000093,853,1,CC0,BASE_ACMG quantities derived from the RING domain M2H functional assay,not a plain missense assay
+BRCA1,urn:mavedb:00000097-a-2,00000097,312,1,CC0,BRCA1 SGE Exon 2 Replicate 1,part of a combined set
+BRCA1,urn:mavedb:00000097-b-2,00000097,312,1,CC0,BRCA1 SGE Exon 2 Replicate 2,part of a combined set
+BRCA1,urn:mavedb:00000097-c-2,00000097,292,1,CC0,BRCA1 SGE Exon 3 Replicate 1,part of a combined set
+BRCA1,urn:mavedb:00000097-d-2,00000097,292,1,CC0,BRCA1 SGE Exon 3 Replicate 2,part of a combined set
+BRCA1,urn:mavedb:00000097-e-2,00000097,293,1,CC0,BRCA1 SGE Exon 4 Replicate 1,part of a combined set
+BRCA1,urn:mavedb:00000097-f-2,00000097,293,1,CC0,BRCA1 SGE Exon 4 Replicate 2,part of a combined set
+BRCA1,urn:mavedb:00000097-g-2,00000097,303,1,CC0,BRCA1 SGE Exon 5 Replicate 1,part of a combined set
+BRCA1,urn:mavedb:00000097-h-2,00000097,303,1,CC0,BRCA1 SGE Exon 5 Replicate 2,part of a combined set
+BRCA1,urn:mavedb:00000097-i-2,00000097,306,1,CC0,BRCA1 SGE Exon 15 Replicate 1,part of a combined set
+BRCA1,urn:mavedb:00000097-j-2,00000097,306,1,CC0,BRCA1 SGE Exon 15 Replicate 2,part of a combined set
+BRCA1,urn:mavedb:00000097-k-2,00000097,311,1,CC0,BRCA1 SGE Exon 16 Replicate 1,part of a combined set
+BRCA1,urn:mavedb:00000097-l-2,00000097,311,1,CC0,BRCA1 SGE Exon 16 Replicate 2,part of a combined set
+BRCA1,urn:mavedb:00000097-m-2,00000097,287,1,CC0,BRCA1 SGE Exon 17 Replicate 1,part of a combined set
+BRCA1,urn:mavedb:00000097-n-2,00000097,287,1,CC0,BRCA1 SGE Exon 17 Replicate 2,part of a combined set
+BRCA1,urn:mavedb:00000097-o-2,00000097,294,1,CC0,BRCA1 SGE Exon 18 Replicate 1,part of a combined set
+BRCA1,urn:mavedb:00000097-p-2,00000097,294,1,CC0,BRCA1 SGE Exon 18 Replicate 2,part of a combined set
+BRCA1,urn:mavedb:00000097-q-2,00000097,303,1,CC0,BRCA1 SGE Exon 19 Replicate 1,part of a combined set
+BRCA1,urn:mavedb:00000097-r-2,00000097,303,1,CC0,BRCA1 SGE Exon 19 Replicate 2,part of a combined set
+BRCA1,urn:mavedb:00000097-s-2,00000097,287,1,CC0,BRCA1 SGE Exon 20 Replicate 1,part of a combined set
+BRCA1,urn:mavedb:00000097-t-2,00000097,287,1,CC0,BRCA1 SGE Exon 20 Replicate 2,part of a combined set
+BRCA1,urn:mavedb:00000097-u-2,00000097,305,1,CC0,BRCA1 SGE Exon 21 Replicate 1,part of a combined set
+BRCA1,urn:mavedb:00000097-v-2,00000097,305,1,CC0,BRCA1 SGE Exon 21 Replicate 2,part of a combined set
+BRCA1,urn:mavedb:00000097-w-2,00000097,288,1,CC0,BRCA1 SGE Exon 22 Replicate 1,part of a combined set
+BRCA1,urn:mavedb:00000097-x-2,00000097,288,1,CC0,BRCA1 SGE Exon 22 Replicate 2,part of a combined set
+BRCA1,urn:mavedb:00000097-y-2,00000097,312,1,CC0,BRCA1 SGE Exon 23 Replicate 1,part of a combined set
+BRCA1,urn:mavedb:00000097-z-2,00000097,312,1,CC0,BRCA1 SGE Exon 23 Replicate 2,part of a combined set
+BTK,urn:mavedb:00000183-a-1,00000183,2005,0,CC0,BTK trypsin digestion,part of a combined set
+BTK,urn:mavedb:00000183-a-2,00000183,2005,0,CC0,BTK chymotrypsin digestion,part of a combined set
+CALM1,urn:mavedb:00000001-c-1,00000001,5957,0,CC0,Human Calmodulin DMS-TileSeq,no recorded loss-of-function mechanism
+CALM1,urn:mavedb:00000001-c-2,00000001,2980,0,CC0,Human Calmodulin imputed and refined,not a plain missense assay
+CARD11,urn:mavedb:00001215-a-1,00001215,3853,0,CC0,Table S2. Functional Scoring CARD11 Growth SGE,no recorded loss-of-function mechanism
+CARD11,urn:mavedb:00001215-a-2,00001215,3823,0,CC0,Table S1. Functional Scoring CARD11 Ibrutinib SGE,gain-of-function or drug assay
+CARD11,urn:mavedb:00001226-a-1,00001226,3844,0,CC0,Scores from diploid SGE of CARD11 exons 3–5 in TMD8 cells,no recorded loss-of-function mechanism
+CARD11,urn:mavedb:00001226-b-1,00001226,3812,0,CC0,Scores from diploid SGE of CARD11 exons 3–5 in TMD8 cells to select for GoF variants,no recorded loss-of-function mechanism
+CBL,urn:mavedb:00000716-a-1,00000716,921,0,CC0,CBL Ubiquitin-associated domain domainome 1.0,no recorded loss-of-function mechanism
+CBS,urn:mavedb:00000005-a-3,00000005,11550,1,CC0,CBS high-B6 imputed and refined,not a plain missense assay
+CBS,urn:mavedb:00000005-a-4,00000005,11550,1,CC0,CBS low-B6 imputed and refined,not a plain missense assay
+CPOX,urn:mavedb:00001282-a-1,00001282,8212,0,CC0,Missense variant effect map for human CPOX,no recorded loss-of-function mechanism
+CPOX,urn:mavedb:00001282-a-2,00001282,7152,0,CC0,Missense variant effect map for human CPOX under mercury exposure,no recorded loss-of-function mechanism
+CRYBA4,urn:mavedb:00000738-a-1,00000738,1661,0,CC0,CRYBA4 Beta/gamma crystallin domain domainome 1.0,no recorded loss-of-function mechanism
+CRYGA,urn:mavedb:00000742-a-1,00000742,1781,0,CC0,CRYGA Beta/gamma crystallin domain domainome 1.0,no recorded loss-of-function mechanism
+CXCR4,urn:mavedb:00000048-a-1,00000048,7021,0,CC0,CXCR4 surface expression,no recorded loss-of-function mechanism
+CXCR4,urn:mavedb:00000048-b-1,00000048,7021,0,CC0,CXCR4 CXCL12 binding,no recorded loss-of-function mechanism
+CXCR4,urn:mavedb:00000048-c-1,00000048,7021,0,CC0,CXCR4 Ab 12G5 binding,no recorded loss-of-function mechanism
+DHFR,urn:mavedb:00000063-a-1,00000063,3132,0,CC0,Growth rate of mutated DHFR with functioning Lon,target not human
+DHFR,urn:mavedb:00000063-b-1,00000063,3171,0,CC0,Growth rate of mutated DHFR with deficient Lon,target not human
+DHFR,urn:mavedb:00001219-a-1,00001219,748,0,CC0,Systematic characterization of indel variants using a yeast-based protein folding sensor,not a plain missense assay
+DHFR,urn:mavedb:00001219-a-2,00001219,748,0,CC0,Systematic characterization of indel variants using a yeast-based protein folding sensor,not a plain missense assay
+DHFR,urn:mavedb:00001219-a-3,00001219,748,0,CC0,Systematic characterization of indel variants using a yeast-based protein folding sensor,not a plain missense assay
+DHFR,urn:mavedb:00001219-a-4,00001219,748,0,CC0,Systematic characterization of indel variants using a yeast-based protein folding sensor,not a plain missense assay
+DMBX1,urn:mavedb:00000771-a-1,00000771,1121,0,CC0,DMBX1 Homeobox domain domainome 1.0,no recorded loss-of-function mechanism
+DNAJB2,urn:mavedb:00000300-0-1,00000300,4567,0,CC0,DNAJB2 combined scores,no recorded loss-of-function mechanism
+DNAJB2,urn:mavedb:00000300-a-1,00000300,4567,0,CC0,DNAJB2 trypsin digestion,no recorded loss-of-function mechanism
+DNAJB2,urn:mavedb:00000300-a-2,00000300,4567,0,CC0,DNAJB2 chymotrypsin digestion,no recorded loss-of-function mechanism
+DNAJC21,urn:mavedb:00000778-a-1,00000778,501,0,CC0,"DNAJC21 Zinc finger, double-stranded RNA binding domain domainome 1.0",no recorded loss-of-function mechanism
+DNAJC5,urn:mavedb:00000780-a-1,00000780,1241,0,CC0,DNAJC5 DnaJ domain domainome 1.0,no recorded loss-of-function mechanism
+DTNA,urn:mavedb:00000787-a-1,00000787,1201,0,CC0,"DTNA Zinc finger, ZZ-type domain domainome 1.0",no recorded loss-of-function mechanism
+EGFR,urn:mavedb:00001204-a-1,00001204,4,0,CC BY 4.0,EGFR gefitinib PC9 cells,not a plain missense assay
+EGFR,urn:mavedb:00001204-a-5,00001204,472,0,CC BY 4.0,"Dabrafenib and Cetuximab HT-29 cells, base editing z-scores (predicted consequence)",not a plain missense assay
+EGFR,urn:mavedb:00001308-0-1,00001308,9996,0,CC0,EGFR abundance — DMSO (standardized),several targets
+EGFR,urn:mavedb:00001308-0-2,00001308,10029,0,CC0,EGFR abundance — HSP90i (standardized),several targets
+EGFR,urn:mavedb:00001308-0-3,00001308,10264,0,CC0,EGFR activity — baseline (standardized),several targets
+EGFR,urn:mavedb:00001308-0-4,00001308,9941,0,CC0,EGFR activity — serum starvation (standardized),several targets
+EGFR,urn:mavedb:00001308-a-1,00001308,9996,0,CC0,EGFR abundance — DMSO,several targets
+EGFR,urn:mavedb:00001308-b-1,00001308,10029,0,CC0,EGFR abundance — HSP90i,several targets
+EGFR,urn:mavedb:00001308-c-1,00001308,10264,0,CC0,EGFR activity — baseline,several targets
+EGFR,urn:mavedb:00001308-d-1,00001308,9941,0,CC0,EGFR activity — serum starvation,several targets
+EPHB2,urn:mavedb:00000140-0-1,00000140,2176,0,CC0,EPHB2 SAM domain combined scores,no recorded loss-of-function mechanism
+EPHB2,urn:mavedb:00000140-a-1,00000140,2176,0,CC0,EPHB2 SAM domain trypsin digestion,no recorded loss-of-function mechanism
+EPHB2,urn:mavedb:00000140-a-2,00000140,2176,0,CC0,EPHB2 SAM domain chymotrypsin digestion,no recorded loss-of-function mechanism
+F9,urn:mavedb:00000015-a-1,00000015,984,0,CC0,Saturation mutagenesis MPRA of F9 promoter,not protein coding
+F9,urn:mavedb:00001200-0-1,00001200,9007,0,CC0,F9 predictor scores,not a plain missense assay
+FGFR1,urn:mavedb:00001256-a-10,00001256,2103,0,CC BY-SA 4.0,FGFR1 pemigatinib resistance,gain-of-function or drug assay
+FGFR1,urn:mavedb:00001256-a-12,00001256,2103,0,CC0,FGFR1 activation,gain-of-function or drug assay
+FGFR1,urn:mavedb:00001256-a-4,00001256,2103,0,CC BY-SA 4.0,FGFR1 futibatinib resistance,gain-of-function or drug assay
+FGFR2,urn:mavedb:00001256-a-1,00001256,2122,0,CC BY-SA 4.0,FGFR2 activation,gain-of-function or drug assay
+FGFR2,urn:mavedb:00001256-a-7,00001256,2122,0,CC BY-SA 4.0,FGFR2 futibatinib resistance,gain-of-function or drug assay
+FGFR2,urn:mavedb:00001256-a-9,00001256,2122,0,CC BY-SA 4.0,FGFR2 pemigatinib resistance,gain-of-function or drug assay
+FGFR2,urn:mavedb:00001329-a-10,00001329,2738,0,CC BY-SA 4.0,FGFR2 DGY-09-192 resistance,gain-of-function or drug assay
+FGFR2,urn:mavedb:00001329-a-11,00001329,2738,0,CC BY-SA 4.0,FGFR2 Fexagratinib resistance,gain-of-function or drug assay
+FGFR2,urn:mavedb:00001329-a-11,00001329,2738,0,CC BY-SA 4.0,FGFR2 Fexagratinib resistance,gain-of-function or drug assay
+FGFR2,urn:mavedb:00001329-a-2,00001329,2738,0,CC BY-SA 4.0,FGFR2 Futibatinib (50 nM) resistance,gain-of-function or drug assay
+FGFR2,urn:mavedb:00001329-a-3,00001329,2738,0,CC BY-SA 4.0,FGFR2 Erdafitinib resistance,gain-of-function or drug assay
+FGFR2,urn:mavedb:00001329-a-6,00001329,2738,0,CC BY-SA 4.0,FGFR2 Lirafugratinib resistance,gain-of-function or drug assay
+FGFR2,urn:mavedb:00001329-a-7,00001329,2738,0,CC BY-SA 4.0,FGFR2 Tinengotinib (50 nM) resistance,gain-of-function or drug assay
+FGFR2,urn:mavedb:00001329-a-8,00001329,2738,0,CC BY-SA 4.0,FGFR2 Tinengotinib (200 nM) resistance,gain-of-function or drug assay
+FGFR2,urn:mavedb:00001329-a-9,00001329,2738,0,CC BY-SA 4.0,FGFR2 LCMB-12 resistance,gain-of-function or drug assay
+FGFR3,urn:mavedb:00001256-a-2,00001256,2102,0,CC BY-SA 4.0,FGFR3 futibatinib resistance,gain-of-function or drug assay
+FGFR3,urn:mavedb:00001256-a-3,00001256,2102,0,CC BY-SA 4.0,FGFR3 activation,gain-of-function or drug assay
+FGFR3,urn:mavedb:00001256-a-5,00001256,2102,0,CC BY-SA 4.0,FGFR3 pemigatinib resistance,gain-of-function or drug assay
+FGFR3,urn:mavedb:00001329-a-1,00001329,2784,0,CC BY-SA 4.0,FGFR3 Erdafitinib resistance,gain-of-function or drug assay
+FGFR3,urn:mavedb:00001329-a-1,00001329,2784,0,CC BY-SA 4.0,FGFR3 Erdafitinib resistance,gain-of-function or drug assay
+FGFR4,urn:mavedb:00001256-a-11,00001256,2080,0,CC BY-SA 4.0,FGFR4 activation,gain-of-function or drug assay
+FGFR4,urn:mavedb:00001256-a-6,00001256,2080,0,CC BY-SA 4.0,FGFR4 futibatinib resistance,gain-of-function or drug assay
+FGFR4,urn:mavedb:00001256-a-8,00001256,2080,0,CC BY-SA 4.0,FGFR4 pemigatinib resistance,gain-of-function or drug assay
+FLI1,urn:mavedb:00000812-a-1,00000812,1641,0,CC0,FLI1 Pointed domain domainome 1.0,no recorded loss-of-function mechanism
+FOXE1,urn:mavedb:00000016-a-1,00000016,2048,1,CC0,Saturation mutagenesis MPRA of FOXE1 promoter,not protein coding
+G6PD,urn:mavedb:00001266-0-1,00001266,9504,0,CC0,G6PD Combined Functional Scores,no recorded loss-of-function mechanism
+G6PD,urn:mavedb:00001266-a-1,00001266,10675,0,CC0,G6PD Yeast Growth Scores,no recorded loss-of-function mechanism
+G6PD,urn:mavedb:00001266-b-1,00001266,10674,0,CC0,G6PD VAMP-seq Scores,no recorded loss-of-function mechanism
+G6PD,urn:mavedb:00001266-c-1,00001266,9145,0,CC0,G6PD Yeast Growth (Control) Scores,no recorded loss-of-function mechanism
+GDI1,urn:mavedb:00000066-a-1,00000066,5008,0,CC0,GDI1  variant effect map score set,no recorded loss-of-function mechanism
+GFI1,urn:mavedb:00000828-a-1,00000828,461,0,CC0,GFI1 Zinc finger C2H2-type domain domainome 1.0,no recorded loss-of-function mechanism
+GFI1,urn:mavedb:00000829-a-1,00000829,441,0,CC0,GFI1 Zinc finger C2H2-type domain domainome 1.0,no recorded loss-of-function mechanism
+GFI1B,urn:mavedb:00000827-a-1,00000827,441,0,CC0,GFI1B Zinc finger C2H2-type domain domainome 1.0,no recorded loss-of-function mechanism
+GP1BB,urn:mavedb:00000017-a-1,00000017,1268,0,CC0,Saturation mutagenesis MPRA of GP1BB promoter,not protein coding
+GPR68,urn:mavedb:00001207-a-1,00001207,9258,0,CC BY-NC-SA 4.0,GPR68 mutational scan of cAMP signaling at pH 6.5,no recorded loss-of-function mechanism
+GPR68,urn:mavedb:00001207-a-2,00001207,9258,0,CC BY-NC-SA 4.0,GPR68 mutational scan of surface expression,no recorded loss-of-function mechanism
+GPR68,urn:mavedb:00001207-a-3,00001207,9258,0,CC BY-NC-SA 4.0,GPR68 cAMP signaling at pH 5.5,no recorded loss-of-function mechanism
+GYPA,urn:mavedb:00000051-c-1,00000051,300,0,CC0,Helix region of Glycophorin A,no recorded loss-of-function mechanism
+HECW2,urn:mavedb:00000845-a-1,00000845,901,0,CC0,HECW2 WW domain domainome 1.0,no recorded loss-of-function mechanism
+HMBS,urn:mavedb:00000108-a-1,00000108,6044,0,CC0,Missense variant effect map for the human ubiquitous HMBS isoform,part of a combined set
+HMBS,urn:mavedb:00000108-b-1,00000108,6486,0,CC0,Missense variant effect map for the human erythroid-specific HMBS isoform,part of a combined set
+HNF4A,urn:mavedb:00000020-a-1,00000020,977,0,CC0,Saturation mutagenesis MPRA of HNF4A promoter,not protein coding
+HOXB1,urn:mavedb:00000853-a-1,00000853,1061,0,CC0,HOXB1 Homeobox domain domainome 1.0,no recorded loss-of-function mechanism
+HUWE1,urn:mavedb:00000234-0-1,00000234,1474,0,CC0,HUWE1 combined scores,no recorded loss-of-function mechanism
+HUWE1,urn:mavedb:00000234-a-1,00000234,1474,0,CC0,HUWE1 trypsin digestion,no recorded loss-of-function mechanism
+HUWE1,urn:mavedb:00000234-a-2,00000234,1474,0,CC0,HUWE1 chymotrypsin digestion,no recorded loss-of-function mechanism
+HUWE1,urn:mavedb:00000854-a-1,00000854,821,0,CC0,HUWE1 Ubiquitin-associated domain domainome 1.0,no recorded loss-of-function mechanism
+IRF6,urn:mavedb:00000022-a-1,00000022,1906,0,CC0,Saturation mutagenesis MPRA of IRF6 enhancer,not protein coding
+ITSN1,urn:mavedb:00000859-a-1,00000859,1141,0,CC0,ITSN1 SH3 domain domainome 1.0,no recorded loss-of-function mechanism
+ITSN1,urn:mavedb:00000860-a-1,00000860,1261,0,CC0,ITSN1 SH3 domain domainome 1.0,no recorded loss-of-function mechanism
+ITSN1,urn:mavedb:00000861-a-1,00000861,1141,0,CC0,ITSN1 SH3 domain domainome 1.0,no recorded loss-of-function mechanism
+ITSN1,urn:mavedb:00000862-a-1,00000862,1161,0,CC0,ITSN1 SH3 domain domainome 1.0,no recorded loss-of-function mechanism
+JAK1,urn:mavedb:00000109-a-1,00000109,24,0,CC0,Base editing screens map mutations affecting interferon-γ signalling in cancer,not a plain missense assay
+KCNE1,urn:mavedb:00000674-a-2,00000674,2554,0,CC0,Trafficking scores for KCNE1 in the presence of KCNQ1,no recorded loss-of-function mechanism
+KCNE1,urn:mavedb:00000674-b-1,00000674,2539,0,CC0,Functional MAVE scores for KCNE1,no recorded loss-of-function mechanism
+KCNE1,urn:mavedb:00000674-c-1,00000674,2544,0,CC0,Trafficking scores for KCNE1 in the absence of KCNQ1,no recorded loss-of-function mechanism
+KCNH2,urn:mavedb:00001230-a-2,00001230,76,0,CC0,Scores from arrayed automated patch clamp experiment for KCNH2,under 200 variants
+KCNQ1,urn:mavedb:00000094-a-15,00000094,62,0,CC0,Normalized currents of 62 KCNQ1 missense SNVs in the homozygous state.,under 200 variants
+KCNQ2,urn:mavedb:00000664-a-10,00000664,30,0,CC0,10. Current densities at +40 mV of 30 non-missense variants co-expressed with wild-type KCNQ2 in CHO cells,not a plain missense assay
+KCNQ2,urn:mavedb:00000664-a-11,00000664,26,0,CC0,11. V1/2 of 26 non-missense variants co-expressed with wild-type KCNQ2 in CHO cells (the other 4 non-missense variants generated too small c,not a plain missense assay
+KCNQ2,urn:mavedb:00000664-a-12,00000664,30,0,CC0,12. Current densities at -40 mV of 30 non-missense variants co-expressed with wild-type KCNQ2 in CHO cells,not a plain missense assay
+KCNQ2,urn:mavedb:00000664-a-13,00000664,57,0,CC0,13. Current densities at +40 mV of 57 variants used as benign controls in OddsPath expressed in CHO cells alone,not a plain missense assay
+KCNQ2,urn:mavedb:00000664-a-14,00000664,57,0,CC0,14. V1/2 of 57 variants used as benign controls in OddsPath expressed in CHO cells alone,not a plain missense assay
+KCNQ2,urn:mavedb:00000664-a-15,00000664,57,0,CC0,15. Current densities at -40 mV of 57 variants used as benign controls in OddsPath expressed in CHO cells alone,not a plain missense assay
+KCNQ2,urn:mavedb:00000664-a-16,00000664,57,0,CC0,16. Current densities at +40 mV of 57 variants used as benign controls in OddsPath co-expressed with wild-type KCNQ2 in CHO cells,not a plain missense assay
+KCNQ2,urn:mavedb:00000664-a-17,00000664,57,0,CC0,17. V1/2 of 57 variants used as benign controls in OddsPath co-expressed with wild-type KCNQ2 in CHO cells,not a plain missense assay
+KCNQ2,urn:mavedb:00000664-a-18,00000664,57,0,CC0,18. Current densities at -40 mV of 57 variants used as benign controls in OddsPath co-expressed with wild-type KCNQ2 in CHO cells,not a plain missense assay
+KCNQ2,urn:mavedb:00000664-a-2,00000664,118,0,CC0,2. V1/2 of 118 missense variants expressed in CHO cells alone,under 200 variants
+KCNQ2,urn:mavedb:00000664-a-7,00000664,30,0,CC0,7. Current densities at +40 mV of 30 non-missense variants expressed in CHO cells alone,not a plain missense assay
+KCNQ2,urn:mavedb:00000664-a-8,00000664,2,0,CC0,8. V1/2 of 2 KCNQ2 non-missense variants expressed in CHO cells alone,not a plain missense assay
+KCNQ2,urn:mavedb:00000664-a-9,00000664,30,0,CC0,9. Current densities at -40 mV of 30 non-missense variants expressed in CHO cells alone,not a plain missense assay
+KCNQ4,urn:mavedb:00000094-a-1,00000094,1,0,CC0,try_dataset_KCNQ4,under 200 variants
+KCNQ4,urn:mavedb:00000094-a-10,00000094,76,0,CC0,Normalized currents of co-expressing 76  variants (normal currents and large leftward shifts in V1/2 in the homozygous state) with WT,under 200 variants
+KCNQ4,urn:mavedb:00000094-a-11,00000094,76,0,CC0,V1/2 of co-expressing 76  variants (normal currents and large leftward shifts in V1/2 in the homozygous state) with WT,under 200 variants
+KCNQ4,urn:mavedb:00000094-a-12,00000094,29,0,CC0,V1/2 properties of 29 synonymous variants expressed alone,under 200 variants
+KCNQ4,urn:mavedb:00000094-a-13,00000094,29,0,CC0,Currents of 29 synonymous variants expressed alone,under 200 variants
+KCNQ4,urn:mavedb:00000094-a-2,00000094,4085,0,CC0,"Normalized currents of 4,085 KCNQ4 missense SNVs in the homozygous state.",no recorded loss-of-function mechanism
+KCNQ4,urn:mavedb:00000094-a-3,00000094,3319,0,CC0,"V1/2 of 3,319 KCNQ4 missense SNVs in the homozygous state",no recorded loss-of-function mechanism
+KCNQ4,urn:mavedb:00000094-a-4,00000094,915,0,CC0,Normalized currents of co-expressing 915  current-reduced variants with WT,no recorded loss-of-function mechanism
+KCNQ4,urn:mavedb:00000094-a-5,00000094,915,0,CC0,V1/2 of co-expressing 915  current-reduced variants with WT,no recorded loss-of-function mechanism
+KCNQ4,urn:mavedb:00000094-a-6,00000094,153,0,CC0,Normalized currents of co-expressing 153 variants (normal currents and large rightward shifts in V1/2 in the homozygous state) with WT,under 200 variants
+KCNQ4,urn:mavedb:00000094-a-7,00000094,153,0,CC0,V1/2 of co-expressing 153 variants (normal currents and large rightward shifts in V1/2 in the homozygous state) with WT,under 200 variants
+KCNQ4,urn:mavedb:00000094-a-8,00000094,43,0,CC0,Normalized currents of co-expressing 43  current-enhanced variants  with WT,under 200 variants
+KCNQ4,urn:mavedb:00000094-a-9,00000094,43,0,CC0,V1/2 of co-expressing 43  current-enhanced variants with WT,under 200 variants
+KDM2B,urn:mavedb:00000868-a-1,00000868,1341,0,CC0,"KDM2B Zinc finger, PHD-finger domain domainome 1.0",no recorded loss-of-function mechanism
+KLF11,urn:mavedb:00000872-a-1,00000872,481,0,CC0,KLF11 Zinc finger C2H2-type domain domainome 1.0,no recorded loss-of-function mechanism
+KRAS,urn:mavedb:00000115-a-1,00000115,3553,0,CC0,binding free energy changes of KRAS-DARPin K55 interaction,no recorded loss-of-function mechanism
+KRAS,urn:mavedb:00000115-a-10,00000115,4515,0,CC0,binding fitness from KRAS-DARPin K27 bindingPCA of KRAS block3,no recorded loss-of-function mechanism
+KRAS,urn:mavedb:00000115-a-11,00000115,8666,0,CC0,binding fitness from KRAS-DARPin K27 bindingPCA of KRAS block2,no recorded loss-of-function mechanism
+KRAS,urn:mavedb:00000115-a-12,00000115,14859,0,CC0,binding fitness from KRAS-DARPin K27 bindingPCA of KRAS block1,no recorded loss-of-function mechanism
+KRAS,urn:mavedb:00000115-a-13,00000115,3361,0,CC0,binding fitness from KRAS-SOS1 bindingPCA of KRAS block3,no recorded loss-of-function mechanism
+KRAS,urn:mavedb:00000115-a-14,00000115,5949,0,CC0,binding fitness from KRAS-SOS1 bindingPCA of KRAS block2,no recorded loss-of-function mechanism
+KRAS,urn:mavedb:00000115-a-15,00000115,12637,0,CC0,binding fitness from KRAS-SOS1 bindingPCA of KRAS block1,no recorded loss-of-function mechanism
+KRAS,urn:mavedb:00000115-a-16,00000115,3833,0,CC0,binding fitness from KRAS-PIK3CGRDB bindingPCA of KRAS block3,no recorded loss-of-function mechanism
+KRAS,urn:mavedb:00000115-a-17,00000115,6893,0,CC0,binding fitness from KRAS-PIK3CGRDB bindingPCA of KRAS block2,no recorded loss-of-function mechanism
+KRAS,urn:mavedb:00000115-a-18,00000115,11096,0,CC0,binding fitness from KRAS-PIK3CGRDB bindingPCA of KRAS block1,no recorded loss-of-function mechanism
+KRAS,urn:mavedb:00000115-a-19,00000115,3351,0,CC0,binding fitness from KRAS-RALGDSRDB bindingPCA of KRAS block3,no recorded loss-of-function mechanism
+KRAS,urn:mavedb:00000115-a-2,00000115,3553,0,CC0,binding free energy changes of KRAS-DARPin K27 interaction,no recorded loss-of-function mechanism
+KRAS,urn:mavedb:00000115-a-20,00000115,5606,0,CC0,binding fitness from KRAS-RALGDSRDB bindingPCA of KRAS block2,no recorded loss-of-function mechanism
+KRAS,urn:mavedb:00000115-a-21,00000115,13676,0,CC0,binding fitness from KRAS-RALGDSRDB bindingPCA of KRAS block1,no recorded loss-of-function mechanism
+KRAS,urn:mavedb:00000115-a-22,00000115,14044,0,CC0,binding fitness from KRAS-RAF1RDB bindingPCA of KRAS block1,no recorded loss-of-function mechanism
+KRAS,urn:mavedb:00000115-a-23,00000115,13845,0,CC0,abundance fitness from abundancePCA of KRAS block1,no recorded loss-of-function mechanism
+KRAS,urn:mavedb:00000115-a-24,00000115,5163,0,CC0,binding fitness from KRAS-RAF1RDB bindingPCA of KRAS block3,no recorded loss-of-function mechanism
+KRAS,urn:mavedb:00000115-a-25,00000115,7459,0,CC0,binding fitness from KRAS-RAF1RDB bindingPCA of KRAS block2,no recorded loss-of-function mechanism
+KRAS,urn:mavedb:00000115-a-26,00000115,12607,0,CC0,binding fitness from KRAS-DARPin K55 bindingPCA of KRAS block1,no recorded loss-of-function mechanism
+KRAS,urn:mavedb:00000115-a-27,00000115,8912,0,CC0,abundance fitness from abundancePCA of KRAS block2,no recorded loss-of-function mechanism
+KRAS,urn:mavedb:00000115-a-28,00000115,4695,0,CC0,abundance fitness from abundancePCA of KRAS block3,no recorded loss-of-function mechanism
+KRAS,urn:mavedb:00000115-a-3,00000115,3553,0,CC0,binding free energy changes of KRAS-SOS1 interaction,no recorded loss-of-function mechanism
+KRAS,urn:mavedb:00000115-a-4,00000115,3553,0,CC0,binding free energy changes of KRAS-PIK3CGRBD interaction,no recorded loss-of-function mechanism
+KRAS,urn:mavedb:00000115-a-5,00000115,3553,0,CC0,binding free energy changes of KRAS-RALGDSRBD interaction,no recorded loss-of-function mechanism
+KRAS,urn:mavedb:00000115-a-6,00000115,3553,0,CC0,binding free energy changes of KRAS-RAF1RBD interaction,no recorded loss-of-function mechanism
+KRAS,urn:mavedb:00000115-a-7,00000115,3553,0,CC0,folding free energy changes of KRAS in abundancePCA,no recorded loss-of-function mechanism
+KRAS,urn:mavedb:00000115-a-8,00000115,4970,0,CC0,binding fitness from KRAS-DARPin K55 bindingPCA of KRAS block3,no recorded loss-of-function mechanism
+KRAS,urn:mavedb:00000115-a-9,00000115,8657,0,CC0,binding fitness from KRAS-DARPin K55 bindingPCA of KRAS block2,no recorded loss-of-function mechanism
+KRAS,urn:mavedb:00001302-0-1,00001302,4053,0,CC0,KRAS abundance — SOS1 activation (standardized),several targets
+KRAS,urn:mavedb:00001302-0-2,00001302,4056,0,CC0,KRAS abundance — LZTR1ko (standardized),several targets
+KRAS,urn:mavedb:00001302-0-3,00001302,4056,0,CC0,KRAS abundance — SOS1 activation in LZTR1ko (standardized),several targets
+KRAS,urn:mavedb:00001302-0-4,00001302,4117,0,CC0,KRAS abundance — baseline (standardized),several targets
+KRAS,urn:mavedb:00001302-0-5,00001302,4138,0,CC0,KRAS activity — SOS1 activation (standardized),several targets
+KRAS,urn:mavedb:00001302-0-6,00001302,4140,0,CC0,KRAS activity — DMSO (standardized),several targets
+KRAS,urn:mavedb:00001302-a-1,00001302,4053,0,CC0,KRAS abundance — SOS1 activation,several targets
+KRAS,urn:mavedb:00001302-b-1,00001302,4056,0,CC0,KRAS abundance — LZTR1ko,several targets
+KRAS,urn:mavedb:00001302-c-1,00001302,4056,0,CC0,KRAS abundance — SOS1 activation in LZTR1ko,several targets
+KRAS,urn:mavedb:00001302-d-1,00001302,4117,0,CC0,KRAS abundance — baseline,several targets
+KRAS,urn:mavedb:00001302-e-1,00001302,4138,0,CC0,KRAS activity — SOS1 activation,several targets
+KRAS,urn:mavedb:00001302-f-1,00001302,4140,0,CC0,KRAS activity — DMSO,several targets
+KRAS,urn:mavedb:00001302-g-1,00001302,3688,0,CC0,KRAS LZTR1 interaction — LZTR1 binding,several targets
+LBR,urn:mavedb:00000297-0-1,00000297,3128,1,CC0,LBR Tudor domain combined scores,target not human
+LBR,urn:mavedb:00000297-a-1,00000297,3128,1,CC0,LBR Tudor domain trypsin digestion,target not human
+LBR,urn:mavedb:00000297-a-2,00000297,3128,1,CC0,LBR Tudor domain chymotrypsin digestion,target not human
+LCK,urn:mavedb:00000151-0-1,00000151,2343,0,CC0,LCK combined scores,no recorded loss-of-function mechanism
+LCK,urn:mavedb:00000151-a-1,00000151,2343,0,CC0,LCK trypsin digestion,no recorded loss-of-function mechanism
+LCK,urn:mavedb:00000151-a-2,00000151,2343,0,CC0,LCK chymotrypsin digestion,no recorded loss-of-function mechanism
+LCK,urn:mavedb:00000875-a-1,00000875,1161,0,CC0,LCK SH3 domain domainome 1.0,no recorded loss-of-function mechanism
+LDB3,urn:mavedb:00000878-a-1,00000878,1661,0,CC0,LDB3 PDZ domain domainome 1.0,no recorded loss-of-function mechanism
+LDLR,urn:mavedb:00000023-a-1,00000023,1083,1,CC0,"Saturation mutagenesis MPRA of LDLR promoter, replicate 1",not protein coding
+LDLR,urn:mavedb:00000023-a-2,00000023,1093,1,CC0,"Saturation mutagenesis MPRA of LDLR promoter, replicate 2",not protein coding
+LDLRAP1,urn:mavedb:00000036-a-1,00000036,6385,1,CC0,LDLRAP1 OBFC1 imputed and refined,not a plain missense assay
+LDLRAP1,urn:mavedb:00000036-a-2,00000036,6383,1,CC0,LDLRAP1 AP2B1 imputed and refined,not a plain missense assay
+LIMS2,urn:mavedb:00000879-a-1,00000879,1181,0,CC0,"LIMS2 Zinc finger, LIM-type domain domainome 1.0",no recorded loss-of-function mechanism
+LMNA,urn:mavedb:00001333-a-2,00001333,17882,0,CC0,LMNA protein abundance in epicardial cells (UbC promoter library),not a plain missense assay
+LMNA,urn:mavedb:00001333-a-6,00001333,17882,0,CC0,LMNA protein abundance in epicardial cells (CAGGS promoter library),not a plain missense assay
+MAP2K1,urn:mavedb:00001204-a-2,00001204,4,0,CC BY 4.0,MAP2K1 dabrafenib and cetuximab HT-29 cells,not a plain missense assay
+MAP2K1,urn:mavedb:00001204-a-3,00001204,10,0,CC BY 4.0,MAP2K1 trametinib HT-29 cells,not a plain missense assay
+MAP2K1,urn:mavedb:00001204-a-4,00001204,142,0,CC BY 4.0,"Dabrafenib and Cetuximab HT-29 cells, base editing z-scores (predicted consequence)",not a plain missense assay
+MAP2K1,urn:mavedb:00001204-a-6,00001204,142,0,CC BY 4.0,"Trametinib HT-29 cells, base editing z-scores (predicted consequence)",not a plain missense assay
+MAP2K1,urn:mavedb:00001206-a-1,00001206,10,0,CC BY 4.0,MAP2K1 trametinib HT-29 cells,not a plain missense assay
+MAP2K1,urn:mavedb:00001206-a-2,00001206,10,0,CC BY 4.0,MAP2K1 trametinib HT-29 cells,not a plain missense assay
+MAP2K1,urn:mavedb:00001306-0-1,00001306,8377,0,CC0,MAP2K1 abundance — DMSO (standardized),several targets
+MAP2K1,urn:mavedb:00001306-0-2,00001306,8108,0,CC0,MAP2K1 abundance — HSP90i (standardized),several targets
+MAP2K1,urn:mavedb:00001306-0-3,00001306,8707,0,CC0,MAP2K1 activity — baseline (standardized),several targets
+MAP2K1,urn:mavedb:00001306-a-1,00001306,8377,0,CC0,MAP2K1 abundance — DMSO,several targets
+MAP2K1,urn:mavedb:00001306-b-1,00001306,8108,0,CC0,MAP2K1 abundance — HSP90i,several targets
+MAP2K1,urn:mavedb:00001306-c-1,00001306,8707,0,CC0,MAP2K1 activity — baseline,several targets
+MAP2K2,urn:mavedb:00001307-0-1,00001307,8612,0,CC0,MAP2K2 abundance — DMSO (standardized),several targets
+MAP2K2,urn:mavedb:00001307-0-2,00001307,8559,0,CC0,MAP2K2 abundance — HSP90i (standardized),several targets
+MAP2K2,urn:mavedb:00001307-0-3,00001307,8758,0,CC0,MAP2K2 activity — baseline (standardized),several targets
+MAP2K2,urn:mavedb:00001307-a-1,00001307,8612,0,CC0,MAP2K2 abundance — DMSO,several targets
+MAP2K2,urn:mavedb:00001307-b-1,00001307,8559,0,CC0,MAP2K2 abundance — HSP90i,several targets
+MAP2K2,urn:mavedb:00001307-c-1,00001307,8758,0,CC0,MAP2K2 activity — baseline,several targets
+MAPK1,urn:mavedb:00000103-a-1,00000103,6810,0,CC0,MAP1K ETP,no recorded loss-of-function mechanism
+MAPK1,urn:mavedb:00000103-b-1,00000103,6810,0,CC0,MAPK1 DOX,no recorded loss-of-function mechanism
+MAPK1,urn:mavedb:00000103-c-1,00000103,6810,0,CC0,MAPK1 SCH772984,no recorded loss-of-function mechanism
+MAPK1,urn:mavedb:00000103-d-1,00000103,6810,0,CC0,MAPK1 VRT-11E,no recorded loss-of-function mechanism
+MET,urn:mavedb:00001310-0-1,00001310,9282,0,CC0,MET abundance — DMSO (standardized),several targets
+MET,urn:mavedb:00001310-0-2,00001310,9286,0,CC0,MET abundance — HSP90i (standardized),several targets
+MET,urn:mavedb:00001310-0-3,00001310,8966,0,CC0,MET activity — baseline (standardized),several targets
+MET,urn:mavedb:00001310-a-1,00001310,9282,0,CC0,MET abundance — DMSO,several targets
+MET,urn:mavedb:00001310-b-1,00001310,9286,0,CC0,MET abundance — HSP90i,several targets
+MET,urn:mavedb:00001310-c-1,00001310,8966,0,CC0,MET activity — baseline,several targets
+MIB1,urn:mavedb:00000898-a-1,00000898,1301,0,CC0,"MIB1 Mind bomb, SH3 repeat domain domainome 1.0",no recorded loss-of-function mechanism
+MID2,urn:mavedb:00000900-a-1,00000900,901,0,CC0,MID2 B-box-type zinc finger domain domainome 1.0,no recorded loss-of-function mechanism
+MPL,urn:mavedb:00000043-a-1,00000043,2415,0,CC0,Novel Drivers of MPL-dependent Oncogenic Transformation,gain-of-function or drug assay
+MPL,urn:mavedb:00000043-a-2,00000043,1966,0,CC0,Novel Modifiers of MPL-dependent Oncogenic Transformation,gain-of-function or drug assay
+MPL,urn:mavedb:00001214-a-1,00001214,620,0,CC0,Constitutive active variants of TpoR,no recorded loss-of-function mechanism
+MPL,urn:mavedb:00001214-a-2,00001214,193,0,CC0,Constitutively active variants of TpoR,under 200 variants
+MPL,urn:mavedb:00001214-c-1,00001214,972,0,CC0,TpoR activation by high dosage of avatrombopag,gain-of-function or drug assay
+MPL,urn:mavedb:00001214-c-2,00001214,155,0,CC0,TpoR activation by high dosage of avatrombopag,gain-of-function or drug assay
+MPL,urn:mavedb:00001214-d-1,00001214,161,0,CC0,TpoR activation by high dosage of eltrombopag,gain-of-function or drug assay
+MPL,urn:mavedb:00001214-d-2,00001214,976,0,CC0,TpoR activation by high dosage of eltrombopag,gain-of-function or drug assay
+MPL,urn:mavedb:00001214-f-1,00001214,160,0,CC0,TpoR activation by low dosage of eltrombopag,gain-of-function or drug assay
+MPL,urn:mavedb:00001214-f-2,00001214,969,0,CC0,TpoR activation by low dosage of eltrombopag,gain-of-function or drug assay
+MPL,urn:mavedb:00001214-g-1,00001214,959,0,CC0,TpoR activation by low dosage of lusutrombopag,gain-of-function or drug assay
+MPL,urn:mavedb:00001214-g-2,00001214,156,0,CC0,TpoR activation by low dosage of lusutrombopag,gain-of-function or drug assay
+MPL,urn:mavedb:00001214-h-1,00001214,970,0,CC0,TpoR activation by high dosage of lusutrombopag,gain-of-function or drug assay
+MPL,urn:mavedb:00001214-h-2,00001214,157,0,CC0,TpoR activation by high dosage of lusutrombopag,gain-of-function or drug assay
+MPL,urn:mavedb:00001214-i-1,00001214,978,0,CC0,TpoR activation by high dosage of Tpo,gain-of-function or drug assay
+MPL,urn:mavedb:00001214-i-2,00001214,165,0,CC0,TpoR activation by high dosage of Tpo,gain-of-function or drug assay
+MPL,urn:mavedb:00001214-j-1,00001214,978,0,CC0,Surface presentation level of hTpoR variants,no recorded loss-of-function mechanism
+MPL,urn:mavedb:00001214-j-2,00001214,157,0,CC0,Surface levels of hTpoR variants,under 200 variants
+MPL,urn:mavedb:00001214-l-1,00001214,156,0,CC0,TpoR activation by low dosage of avatrombopag,gain-of-function or drug assay
+MPL,urn:mavedb:00001214-l-2,00001214,970,0,CC0,TpoR activation by low dosage of avatrombopag,gain-of-function or drug assay
+MPL,urn:mavedb:00001214-n-2,00001214,155,0,CC0,TpoR activation by low dosage of Tpo,gain-of-function or drug assay
+MPL,urn:mavedb:00001214-n-2,00001214,155,0,CC0,TpoR activation by low dosage of Tpo,gain-of-function or drug assay
+MPL,urn:mavedb:00001214-o-1,00001214,948,0,CC0,TpoR activation by low dosage of romi-peptide,gain-of-function or drug assay
+MPL,urn:mavedb:00001214-o-2,00001214,151,0,CC0,TpoR activation by low dosage of romi-peptide,gain-of-function or drug assay
+MPL,urn:mavedb:00001214-p-1,00001214,970,0,CC0,TpoR activation by high dosage of romi-peptide,gain-of-function or drug assay
+MPL,urn:mavedb:00001214-p-2,00001214,158,0,CC0,TpoR activation by high dosage of romi-peptide,gain-of-function or drug assay
+MXI1,urn:mavedb:00000914-a-1,00000914,1021,0,CC0,"MXI1 Myc-type, basic helix-loop-helix (bHLH) domain domainome 1.0",no recorded loss-of-function mechanism
+MYC,urn:mavedb:00000025-a-1,00000025,1950,0,CC0,Saturation mutagenesis MPRA of MYC enhancer (rs6983267),not protein coding
+MYC,urn:mavedb:00000026-a-1,00000026,1681,0,CC0,Saturation mutagenesis MPRA of MYC enhancer (rs11986220),not protein coding
+NDUFAF6,urn:mavedb:00000663-a-1,00000663,5715,0,CC0,NDUFAF6,no recorded loss-of-function mechanism
+NEDD4L,urn:mavedb:00000215-0-1,00000215,884,0,CC0,Nedd4l combined scores,target not human
+NEDD4L,urn:mavedb:00000215-a-1,00000215,884,0,CC0,Nedd4l trypsin digestion,target not human
+NEDD4L,urn:mavedb:00000215-a-2,00000215,884,0,CC0,Nedd4l chymotrypsin digestion,target not human
+NEDD4L,urn:mavedb:00000931-a-1,00000931,1021,0,CC0,NEDD4L WW domain domainome 1.0,no recorded loss-of-function mechanism
+NEDD4L,urn:mavedb:00000932-a-1,00000932,981,0,CC0,NEDD4L WW domain domainome 1.0,no recorded loss-of-function mechanism
+NEDD4L,urn:mavedb:00000933-a-1,00000933,881,0,CC0,NEDD4L WW domain domainome 1.0,no recorded loss-of-function mechanism
+NPHP1,urn:mavedb:00000186-a-1,00000186,1660,1,CC0,NPHP1 trypsin digestion,part of a combined set
+NPHP1,urn:mavedb:00000186-a-2,00000186,1660,1,CC0,NPHP1 chymotrypsin digestion,part of a combined set
+NPHP1,urn:mavedb:00000187-a-1,00000187,1301,1,CC0,NPHP1 (F13S) trypsin digestion,part of a combined set
+NPHP1,urn:mavedb:00000187-a-2,00000187,1301,1,CC0,NPHP1 (F13S) chymotrypsin digestion,part of a combined set
+NPHP1,urn:mavedb:00000188-a-1,00000188,1301,1,CC0,NPHP1 (V29A) trypsin digestion,part of a combined set
+NPHP1,urn:mavedb:00000188-a-2,00000188,1301,1,CC0,NPHP1 (V29A) chymotrypsin digestion,part of a combined set
+NR3C1,urn:mavedb:00000939-a-1,00000939,1521,0,CC0,"NR3C1 Zinc finger, nuclear hormone receptor-type domain domainome 1.0",no recorded loss-of-function mechanism
+PALB2,urn:mavedb:00001278-b-1,00001278,179,1,CC0,SGE Functional scores of PALB2 variants in exon 10,under 200 variants
+PARD3,urn:mavedb:00000948-a-1,00000948,1861,0,CC0,PARD3 PDZ domain domainome 1.0,no recorded loss-of-function mechanism
+PDZRN3,urn:mavedb:00000957-a-1,00000957,1801,0,CC0,PDZRN3 PDZ domain domainome 1.0,no recorded loss-of-function mechanism
+PDZRN3,urn:mavedb:00000958-a-1,00000958,1901,0,CC0,PDZRN3 PDZ domain domainome 1.0,no recorded loss-of-function mechanism
+PITX2,urn:mavedb:00000295-a-1,00000295,1466,0,CC0,PITX2 homeodomain trypsin digestion,part of a combined set
+PITX2,urn:mavedb:00000295-a-2,00000295,1466,0,CC0,PITX2 homeodomain chymotrypsin digestion,part of a combined set
+PITX2,urn:mavedb:00000296-a-1,00000296,2224,0,CC0,PITX2 homeodomain (R24H mutant) trypsin digestion,part of a combined set
+PITX2,urn:mavedb:00000296-a-2,00000296,2224,0,CC0,PITX2 homeodomain (R24H mutant) chymotrypsin digestion,part of a combined set
+PKLR,urn:mavedb:00000027-a-1,00000027,1776,0,CC0,"Saturation mutagenesis MPRA of PKLR promoter, 24h",not protein coding
+PKLR,urn:mavedb:00000027-b-1,00000027,1794,0,CC0,"Saturation mutagenesis MPRA of PKLR promoter, 48h",not protein coding
+PLCG2,urn:mavedb:00000962-a-1,00000962,1121,0,CC0,PLCG2 SH3 domain domainome 1.0,no recorded loss-of-function mechanism
+POLG,urn:mavedb:00000355-0-1,00000355,6069,0,CC0,POLG_PESV combined scores,target not human
+POLG,urn:mavedb:00000355-a-1,00000355,6069,0,CC0,POLG_PESV trypsin digestion,target not human
+POLG,urn:mavedb:00000355-a-2,00000355,6069,0,CC0,POLG_PESV chymotrypsin digestion,target not human
+POU6F2,urn:mavedb:00000981-a-1,00000981,1101,0,CC0,POU6F2 Homeobox domain domainome 1.0,no recorded loss-of-function mechanism
+PRDM16,urn:mavedb:00000985-a-1,00000985,441,0,CC0,PRDM16 Zinc finger C2H2-type domain domainome 1.0,no recorded loss-of-function mechanism
+PRDM8,urn:mavedb:00000987-a-1,00000987,421,0,CC0,PRDM8 Zinc finger C2H2-type domain domainome 1.0,no recorded loss-of-function mechanism
+PRKCD,urn:mavedb:00000988-a-1,00000988,1101,0,CC0,"PRKCD Protein kinase C-like, phorbol ester/diacylglycerol-binding domain domainome 1.0",no recorded loss-of-function mechanism
+PRPF3,urn:mavedb:00000990-a-1,00000990,1361,0,CC0,PRPF3 PWI domain domainome 1.0,no recorded loss-of-function mechanism
+PRRX1,urn:mavedb:00000997-a-1,00000997,1121,0,CC0,PRRX1 Homeobox domain domainome 1.0,no recorded loss-of-function mechanism
+PSTPIP1,urn:mavedb:00000998-a-1,00000998,1121,0,CC0,PSTPIP1 SH3 domain domainome 1.0,no recorded loss-of-function mechanism
+PTPN11,urn:mavedb:00001304-0-1,00001304,12369,0,CC0,PTPN11 abundance — baseline (standardized),several targets
+PTPN11,urn:mavedb:00001304-0-2,00001304,12618,0,CC0,PTPN11 activity — baseline (standardized),several targets
+PTPN11,urn:mavedb:00001304-a-1,00001304,12369,0,CC0,PTPN11 abundance — baseline,several targets
+PTPN11,urn:mavedb:00001304-b-1,00001304,12618,0,CC0,PTPN11 activity — baseline,several targets
+RAD51C,urn:mavedb:00000673-a-2,00000673,1092,0,CC BY 4.0,RAD51C SGE Exon 1,part of a combined set
+RAD51C,urn:mavedb:00000673-b-1,00000673,632,0,CC BY 4.0,RAD51C SGE Exon 6,part of a combined set
+RAD51C,urn:mavedb:00000673-c-1,00000673,1829,0,CC BY 4.0,RAD51C SGE Exon 2,part of a combined set
+RAD51C,urn:mavedb:00000673-d-1,00000673,1288,0,CC BY 4.0,RAD51C SGE Exon 3,part of a combined set
+RAD51C,urn:mavedb:00000673-e-1,00000673,1095,0,CC BY 4.0,RAD51C SGE Exon 4,part of a combined set
+RAD51C,urn:mavedb:00000673-f-1,00000673,1086,0,CC BY 4.0,RAD51C SGE Exon 5,part of a combined set
+RAD51C,urn:mavedb:00000673-g-1,00000673,611,0,CC BY 4.0,RAD51C SGE Exon 7,part of a combined set
+RAD51C,urn:mavedb:00000673-h-1,00000673,677,0,CC BY 4.0,RAD51C SGE Exon 8,part of a combined set
+RAD51C,urn:mavedb:00000673-i-1,00000673,878,0,CC BY 4.0,RAD51C SGE Exon 9,part of a combined set
+RAF1,urn:mavedb:00000061-a-1,00000061,298,0,CC0,RAF variant selected after 2h,no recorded loss-of-function mechanism
+RAF1,urn:mavedb:00000061-b-1,00000061,298,0,CC0,RAF variant selected after 4h,no recorded loss-of-function mechanism
+RAF1,urn:mavedb:00000061-c-1,00000061,298,0,CC0,RAF variant selected after 6h,no recorded loss-of-function mechanism
+RAF1,urn:mavedb:00000061-d-1,00000061,298,0,CC0,RAF variant selected after 8h,no recorded loss-of-function mechanism
+RAF1,urn:mavedb:00000061-e-1,00000061,298,0,CC0,RAF variant selected after 10h,no recorded loss-of-function mechanism
+RAF1,urn:mavedb:00000061-f-1,00000061,298,0,CC0,RAF variant selected after 12h,no recorded loss-of-function mechanism
+RAF1,urn:mavedb:00000061-g-1,00000061,298,0,CC0,RAF variant selected after 24h,no recorded loss-of-function mechanism
+RAF1,urn:mavedb:00000061-h-1,00000061,298,0,CC0,RAF variant selected after 48h,no recorded loss-of-function mechanism
+RAF1,urn:mavedb:00000061-i-1,00000061,298,0,CC0,RAF variant selected after 72h,no recorded loss-of-function mechanism
+RAF1,urn:mavedb:00001002-a-1,00001002,1421,0,CC0,RAF1 Raf-like Ras-binding domain domainome 1.0,no recorded loss-of-function mechanism
+RAF1,urn:mavedb:00001316-0-1,00001316,13814,0,CC0,RAF1 abundance — HSP90i (standardized),several targets
+RAF1,urn:mavedb:00001316-0-2,00001316,14042,0,CC0,RAF1 abundance — baseline (standardized),several targets
+RAF1,urn:mavedb:00001316-0-3,00001316,14041,0,CC0,RAF1 activity — baseline (standardized),several targets
+RAF1,urn:mavedb:00001316-a-1,00001316,6813,0,CC0,RAF1 (C-terminal construct) abundance — HSP90i,several targets
+RAF1,urn:mavedb:00001316-b-1,00001316,6900,0,CC0,RAF1 (C-terminal construct) abundance — baseline,several targets
+RAF1,urn:mavedb:00001316-c-1,00001316,6927,0,CC0,RAF1 (C-terminal construct) activity — baseline,several targets
+RAF1,urn:mavedb:00001316-d-1,00001316,7009,0,CC0,RAF1 (N-terminal construct) abundance — HSP90i,several targets
+RAF1,urn:mavedb:00001316-e-1,00001316,7150,0,CC0,RAF1 (N-terminal construct) abundance — baseline,several targets
+RAF1,urn:mavedb:00001316-f-1,00001316,7121,0,CC0,RAF1 (N-terminal construct) activity — baseline,several targets
+RASA1,urn:mavedb:00000329-a-1,00000329,3732,1,CC0,RASA1 trypsin digestion,part of a combined set
+RASA1,urn:mavedb:00000329-a-2,00000329,3732,1,CC0,RASA1 chymotrypsin digestion,part of a combined set
+RBM20,urn:mavedb:00001330-a-1,00001330,1131,0,CC BY 4.0,Variant scores for RBM20 RS-rich domain - localization assay - HeLa Kyoto,no recorded loss-of-function mechanism
+RBM20,urn:mavedb:00001330-a-3,00001330,1131,0,CC BY 4.0,Variant scores for RBM20 RS-rich domain - splicing assay - HeLa Kyoto,not a plain missense assay
+RBM20,urn:mavedb:00001330-a-3,00001330,1131,0,CC BY 4.0,Variant scores for RBM20 RS-rich domain - splicing assay - HeLa Kyoto,not a plain missense assay
+RBM20,urn:mavedb:00001331-a-1,00001331,1363,0,CC BY 4.0,Variant scores for RBM20 RRM domain - localization assay - HeLa Kyoto,no recorded loss-of-function mechanism
+RBM20,urn:mavedb:00001331-a-2,00001331,1460,0,CC BY 4.0,Variant scores for RBM20 RRM domain - localization assay - AC16,no recorded loss-of-function mechanism
+RBM20,urn:mavedb:00001331-a-3,00001331,1454,0,CC BY 4.0,Variant scores for RBM20 RRM domain - splicing assay - HeLa Kyoto,not a plain missense assay
+RBM20,urn:mavedb:00001332-a-1,00001332,1865,0,CC BY 4.0,Variant scores for RBM20 E-rich domain - localization assay - HeLa Kyoto,no recorded loss-of-function mechanism
+RBM20,urn:mavedb:00001332-a-2,00001332,1867,0,CC BY 4.0,Variant scores for RBM20 E-rich domain - splicing assay - HeLa Kyoto,not a plain missense assay
+RET,urn:mavedb:00000028-a-1,00000028,1962,0,CC0,Saturation mutagenesis MPRA of RET enhancer,not protein coding
+RET,urn:mavedb:00001311-0-1,00001311,9660,0,CC0,RET abundance — HSP90i (standardized),several targets
+RET,urn:mavedb:00001311-0-2,00001311,9657,0,CC0,RET abundance — baseline (standardized),several targets
+RET,urn:mavedb:00001311-0-3,00001311,10114,0,CC0,RET activity — baseline (standardized),several targets
+RET,urn:mavedb:00001311-a-1,00001311,9660,0,CC0,RET abundance — HSP90i,several targets
+RET,urn:mavedb:00001311-b-1,00001311,9657,0,CC0,RET abundance — baseline,several targets
+RET,urn:mavedb:00001311-c-1,00001311,10114,0,CC0,RET activity — baseline,several targets
+RHO,urn:mavedb:00001237-a-1,00001237,430,0,CC0,VarChAMP_Imaging_Localization_May_2025,several targets
+RHO,urn:mavedb:00001237-a-2,00001237,430,0,CC0,VarChAMP_Imaging_Morphological_Change_May_2025,several targets
+RNF113A,urn:mavedb:00001018-a-1,00001018,501,0,CC0,"RNF113A Zinc finger, CCCH-type domain domainome 1.0",no recorded loss-of-function mechanism
+SAMD9,urn:mavedb:00001035-a-1,00001035,1461,0,CC0,SAMD9 Sterile alpha motif domain domainome 1.0,no recorded loss-of-function mechanism
+SASH1,urn:mavedb:00001037-a-1,00001037,1421,0,CC0,SASH1 Sterile alpha motif domain domainome 1.0,no recorded loss-of-function mechanism
+SCN5A,urn:mavedb:00001233-a-1,00001233,49,0,CC0,Scores from automatic patch clamping assay of SCN5A variants in HEK293T cells,under 200 variants
+SGCA,urn:mavedb:00001283-a-1,00001283,3483,0,CC BY 4.0,SGCA variants effects on α-sarcoglycan surface expression,no recorded loss-of-function mechanism
+SGCA,urn:mavedb:00001328-a-1,00001328,7740,0,CC0,Variant Abundance Score in High vs Low Cell-surface SGCA protein levels,no recorded loss-of-function mechanism
+SGCB,urn:mavedb:00000659-a-1,00000659,6327,0,CC0,SGCB All AA,no recorded loss-of-function mechanism
+SHROOM4,urn:mavedb:00001049-a-1,00001049,1721,0,CC0,SHROOM4 PDZ domain domainome 1.0,no recorded loss-of-function mechanism
+SIX2,urn:mavedb:00001051-a-1,00001051,1001,0,CC0,SIX2 Homeobox domain domainome 1.0,no recorded loss-of-function mechanism
+SMN1,urn:mavedb:00000159-0-1,00000159,1259,0,CC0,SMN Tudor domain combined scores,no recorded loss-of-function mechanism
+SMN1,urn:mavedb:00000159-a-1,00000159,1259,0,CC0,SMN Tudor domain trypsin digestion,no recorded loss-of-function mechanism
+SMN1,urn:mavedb:00000159-a-2,00000159,1259,0,CC0,SMN Tudor domain chymotrypsin digestion,no recorded loss-of-function mechanism
+SNCA,urn:mavedb:00000045-a-1,00000045,2800,0,CC0,Deep Mutational Scanning of alpha-Synuclein based on Toxicity in Yeast Treated with MG-132,not a plain missense assay
+SNCA,urn:mavedb:00000045-b-1,00000045,2800,0,CC0,Deep Mutational Scanning of alpha-Synuclein based on Toxicity in Yeast Treated with Geldanamycin,not a plain missense assay
+SNCA,urn:mavedb:00000045-c-1,00000045,2800,0,CC0,Deep Mutational Scanning of alpha-Synuclein based on Toxicity in Yeast Treated with Miconazole,not a plain missense assay
+SNCA,urn:mavedb:00000045-d-1,00000045,2800,0,CC0,Deep Mutational Scanning of alpha-Synuclein based on Toxicity in Yeast Treated with Melatonin,not a plain missense assay
+SNCA,urn:mavedb:00000045-e-1,00000045,2800,0,CC0,Deep Mutational Scanning of alpha-Synuclein based on Toxicity in Yeast Treated with Menadione,not a plain missense assay
+SNCA,urn:mavedb:00000045-f-1,00000045,2800,0,CC0,Deep Mutational Scanning of alpha-Synuclein based on Toxicity in Yeast Treated with Spermidine,not a plain missense assay
+SNCA,urn:mavedb:00000045-g-1,00000045,2800,0,CC0,Deep Mutational Scanning of alpha-Synuclein based on Toxicity in Yeast Treated with Dopamine,not a plain missense assay
+SNCA,urn:mavedb:00000045-h-1,00000045,2800,0,CC0,Deep Mutational Scanning of alpha-Synuclein based on Toxicity in Yeast,not a plain missense assay
+SNCA,urn:mavedb:00000045-i-1,00000045,2800,0,CC0,Deep Mutational Scanning of alpha-Synuclein based on Toxicity in Yeast Treated with Rapamycin,not a plain missense assay
+SNCA,urn:mavedb:00000045-j-1,00000045,2800,0,CC0,Deep Mutational Scanning of alpha-Synuclein based on Toxicity in Yeast Treated with Tunicamycin,not a plain missense assay
+SNCA,urn:mavedb:00000045-k-1,00000045,2800,0,CC0,Deep Mutational Scanning of alpha-Synuclein based on Expression Level in Yeast,no recorded loss-of-function mechanism
+SNCA,urn:mavedb:00000045-l-1,00000045,2800,0,CC0,Deep Mutational Scanning of alpha-Synuclein based on Toxicity in Yeast Treated with Brefeldin A,not a plain missense assay
+SNCA,urn:mavedb:00001249-a-1,00001249,2800,0,CC0,Concentration-Dependent Deep Mutational Scanning of alpha-Synuclein in Yeast (0.1%),not a plain missense assay
+SNCA,urn:mavedb:00001249-a-2,00001249,2800,0,CC0,Concentration-Dependent Deep Mutational Scanning of alpha-Synuclein in Yeast (0.01%),not a plain missense assay
+SNCA,urn:mavedb:00001249-a-3,00001249,2800,0,CC0,Concentration-Dependent Deep Mutational Scanning of alpha-Synuclein in Yeast (0.001%),not a plain missense assay
+SNCA,urn:mavedb:00001249-a-4,00001249,2800,0,CC0,Concentration-Dependent Deep Mutational Scanning of alpha-Synuclein in Yeast (1%),not a plain missense assay
+SNCA,urn:mavedb:00001272-a-1,00001272,2800,0,CC0,Deep Mutational Scanning of alpha-Synuclein Aggregation in Yeast,not a plain missense assay
+SNTA1,urn:mavedb:00001061-a-1,00001061,1701,0,CC0,Snta1 PDZ domain domainome 1.0,target not human
+SNTA1,urn:mavedb:00001062-a-1,00001062,1861,0,CC0,SNTA1 PDZ domain domainome 1.0,no recorded loss-of-function mechanism
+SOD1,urn:mavedb:00001217-a-3,00001217,2906,0,CC0,SOD1 abundance map score set,no recorded loss-of-function mechanism
+SOD1,urn:mavedb:00001217-a-4,00001217,2910,0,CC0,SOD1 activity map score set,no recorded loss-of-function mechanism
+SOS1,urn:mavedb:00001312-0-1,00001312,8520,0,CC0,SOS1 abundance — baseline (standardized),several targets
+SOS1,urn:mavedb:00001312-0-2,00001312,8916,0,CC0,SOS1 activity — baseline (standardized),several targets
+SOS1,urn:mavedb:00001312-a-1,00001312,8520,0,CC0,SOS1 abundance — baseline,several targets
+SOS1,urn:mavedb:00001312-b-1,00001312,8916,0,CC0,SOS1 activity — baseline,several targets
+SOS2,urn:mavedb:00001313-0-1,00001313,8606,0,CC0,SOS2 abundance — DMSO (standardized),several targets
+SOS2,urn:mavedb:00001313-0-2,00001313,8580,0,CC0,SOS2 abundance — HSP90i (standardized),several targets
+SOS2,urn:mavedb:00001313-0-3,00001313,11107,0,CC0,SOS2 activity — baseline (standardized),several targets
+SOS2,urn:mavedb:00001313-b-1,00001313,8580,0,CC0,SOS2 abundance — HSP90i,several targets
+SOX17,urn:mavedb:00001064-a-1,00001064,1361,0,CC0,SOX17 High mobility group box domain domainome 1.0,no recorded loss-of-function mechanism
+SPOP,urn:mavedb:00001258-a-1,00001258,7441,0,CC0,Selection of loss-of-function SPOP via yeast survival assay,no recorded loss-of-function mechanism
+SPTA1,urn:mavedb:00001074-a-1,00001074,1161,0,CC0,SPTA1 SH3 domain domainome 1.0,no recorded loss-of-function mechanism
+SPTAN1,urn:mavedb:00000125-0-1,00000125,1236,0,CC0,SPTAN1 combined scores,target not human
+SPTAN1,urn:mavedb:00000125-a-1,00000125,1236,0,CC0,SPTAN1 trypsin digestion,target not human
+SPTAN1,urn:mavedb:00000125-a-2,00000125,1236,0,CC0,SPTAN1 chymotrypsin digestion,target not human
+SPTAN1,urn:mavedb:00000126-0-1,00000126,1231,0,CC0,SPTAN1 (F47A) combined scores,target not human
+SPTAN1,urn:mavedb:00000126-a-1,00000126,1231,0,CC0,SPTAN1 (F47A) trypsin digestion,target not human
+SPTAN1,urn:mavedb:00000126-a-2,00000126,1231,0,CC0,SPTAN1 (F47A) chymotrypsin digestion,target not human
+SPTAN1,urn:mavedb:00000127-0-1,00000127,1232,0,CC0,SPTAN1 (L5S) combined scores,target not human
+SPTAN1,urn:mavedb:00000127-a-1,00000127,1232,0,CC0,SPTAN1 (L5S) trypsin digestion,target not human
+SPTAN1,urn:mavedb:00000127-a-2,00000127,1232,0,CC0,SPTAN1 (L5S) chymotrypsin digestion,target not human
+SPTAN1,urn:mavedb:00000134-0-1,00000134,1701,0,CC0,SPTAN1 SH3 domain combined scores,target not human
+SPTAN1,urn:mavedb:00000134-a-1,00000134,1701,0,CC0,SPTAN1 SH3 domain trypsin digestion,target not human
+SPTAN1,urn:mavedb:00000134-a-2,00000134,1701,0,CC0,SPTAN1 SH3 domain chymotrypsin digestion,target not human
+SPTAN1,urn:mavedb:00000148-0-1,00000148,1595,0,CC0,SPTAN1 combined scores,target not human
+SPTAN1,urn:mavedb:00000148-a-1,00000148,1595,0,CC0,SPTAN1 trypsin digestion,target not human
+SPTAN1,urn:mavedb:00000148-a-2,00000148,1595,0,CC0,SPTAN1 chymotrypsin digestion,target not human
+SPTAN1,urn:mavedb:00000149-0-1,00000149,1230,0,CC0,SPTAN1 (R44S) combined scores,target not human
+SPTAN1,urn:mavedb:00000149-a-1,00000149,1230,0,CC0,SPTAN1 (R44S) trypsin digestion,target not human
+SPTAN1,urn:mavedb:00000149-a-2,00000149,1230,0,CC0,SPTAN1 (R44S) chymotrypsin digestion,target not human
+SPTAN1,urn:mavedb:00000150-0-1,00000150,1233,0,CC0,SPTAN1 (W36A) combined scores,target not human
+SPTAN1,urn:mavedb:00000150-a-1,00000150,1233,0,CC0,SPTAN1 (W36A) trypsin digestion,target not human
+SPTAN1,urn:mavedb:00000150-a-2,00000150,1233,0,CC0,SPTAN1 (W36A) chymotrypsin digestion,target not human
+SPTAN1,urn:mavedb:00000180-0-1,00000180,1620,0,CC0,SPTAN1 combined scores,target not human
+SPTAN1,urn:mavedb:00000180-a-1,00000180,1620,0,CC0,SPTAN1 trypsin digestion,target not human
+SPTAN1,urn:mavedb:00000180-a-2,00000180,1620,0,CC0,SPTAN1 chymotrypsin digestion,target not human
+SPTAN1,urn:mavedb:00000182-0-1,00000182,1594,0,CC0,SPTAN1 combined scores,target not human
+SPTAN1,urn:mavedb:00000182-a-1,00000182,1594,0,CC0,SPTAN1 trypsin digestion,target not human
+SPTAN1,urn:mavedb:00000182-a-2,00000182,1594,0,CC0,SPTAN1 chymotrypsin digestion,target not human
+SPTAN1,urn:mavedb:00000194-0-1,00000194,1663,0,CC0,SPTAN1 combined scores,target not human
+SPTAN1,urn:mavedb:00000194-a-1,00000194,1663,0,CC0,SPTAN1 trypsin digestion,target not human
+SPTAN1,urn:mavedb:00000194-a-2,00000194,1663,0,CC0,SPTAN1 chymotrypsin digestion,target not human
+SPTAN1,urn:mavedb:00000195-0-1,00000195,4103,0,CC0,SPTAN1 combined scores,target not human
+SPTAN1,urn:mavedb:00000195-a-1,00000195,4103,0,CC0,SPTAN1 trypsin digestion,target not human
+SPTAN1,urn:mavedb:00000195-a-2,00000195,4103,0,CC0,SPTAN1 chymotrypsin digestion,target not human
+SPTAN1,urn:mavedb:00000232-0-1,00000232,2287,0,CC0,SPTAN1 combined scores,target not human
+SPTAN1,urn:mavedb:00000232-a-1,00000232,2287,0,CC0,SPTAN1 trypsin digestion,target not human
+SPTAN1,urn:mavedb:00000232-a-2,00000232,2287,0,CC0,SPTAN1 chymotrypsin digestion,target not human
+SPTAN1,urn:mavedb:00000273-0-1,00000273,1426,0,CC0,SPTAN1 combined scores,target not human
+SPTAN1,urn:mavedb:00000273-a-1,00000273,1426,0,CC0,SPTAN1 trypsin digestion,target not human
+SPTAN1,urn:mavedb:00000273-a-2,00000273,1426,0,CC0,SPTAN1 chymotrypsin digestion,target not human
+SPTAN1,urn:mavedb:00000284-0-1,00000284,2281,0,CC0,SPTAN1 combined scores,target not human
+SPTAN1,urn:mavedb:00000284-a-1,00000284,2281,0,CC0,SPTAN1 trypsin digestion,target not human
+SPTAN1,urn:mavedb:00000284-a-2,00000284,2281,0,CC0,SPTAN1 chymotrypsin digestion,target not human
+SPTAN1,urn:mavedb:00000302-0-1,00000302,1662,0,CC0,SPTAN1 combined scores,target not human
+SPTAN1,urn:mavedb:00000302-a-1,00000302,1662,0,CC0,SPTAN1 trypsin digestion,target not human
+SPTAN1,urn:mavedb:00000302-a-2,00000302,1662,0,CC0,SPTAN1 chymotrypsin digestion,target not human
+SPTAN1,urn:mavedb:00000375-0-1,00000375,2961,0,CC0,SPTAN1 combined scores,target not human
+SPTAN1,urn:mavedb:00000375-a-1,00000375,2961,0,CC0,SPTAN1 trypsin digestion,target not human
+SPTAN1,urn:mavedb:00000375-a-2,00000375,2961,0,CC0,SPTAN1 chymotrypsin digestion,target not human
+SPTAN1,urn:mavedb:00000376-0-1,00000376,1522,0,CC0,SPTAN1 (F60A) combined scores,target not human
+SPTAN1,urn:mavedb:00000376-a-1,00000376,1522,0,CC0,SPTAN1 (F60A) trypsin digestion,target not human
+SPTAN1,urn:mavedb:00000376-a-2,00000376,1522,0,CC0,SPTAN1 (F60A) chymotrypsin digestion,target not human
+SPTAN1,urn:mavedb:00000377-0-1,00000377,1518,0,CC0,SPTAN1 (W41S) combined scores,target not human
+SPTAN1,urn:mavedb:00000377-a-1,00000377,1518,0,CC0,SPTAN1 (W41S) trypsin digestion,target not human
+SPTAN1,urn:mavedb:00000377-a-2,00000377,1518,0,CC0,SPTAN1 (W41S) chymotrypsin digestion,target not human
+SPTAN1,urn:mavedb:00000396-0-1,00000396,1230,0,CC0,SPTAN1 combined scores,target not human
+SPTAN1,urn:mavedb:00000396-a-1,00000396,1230,0,CC0,SPTAN1 trypsin digestion,target not human
+SPTAN1,urn:mavedb:00000396-a-2,00000396,1230,0,CC0,SPTAN1 chymotrypsin digestion,target not human
+SPTAN1,urn:mavedb:00000412-a-1,00000412,1597,0,CC0,SPTAN1 trypsin digestion,part of a combined set
+SPTAN1,urn:mavedb:00000412-a-2,00000412,1597,0,CC0,SPTAN1 chymotrypsin digestion,part of a combined set
+SPTAN1,urn:mavedb:00000413-a-1,00000413,1319,0,CC0,SPTAN1 trypsin digestion,part of a combined set
+SPTAN1,urn:mavedb:00000413-a-2,00000413,1319,0,CC0,SPTAN1 chymotrypsin digestion,part of a combined set
+SPTAN1,urn:mavedb:00000414-a-1,00000414,1318,0,CC0,SPTAN1 (A10S) trypsin digestion,part of a combined set
+SPTAN1,urn:mavedb:00000414-a-2,00000414,1318,0,CC0,SPTAN1 (A10S) chymotrypsin digestion,part of a combined set
+SPTAN1,urn:mavedb:00000415-a-1,00000415,1320,0,CC0,SPTAN1 (M24A) trypsin digestion,part of a combined set
+SPTAN1,urn:mavedb:00000415-a-2,00000415,1320,0,CC0,SPTAN1 (M24A) chymotrypsin digestion,part of a combined set
+SPTAN1,urn:mavedb:00001076-a-1,00001076,1181,0,CC0,SPTAN1 SH3 domain domainome 1.0,target not human
+SQSTM1,urn:mavedb:00000256-0-1,00000256,1669,0,CC0,SQSTM1 combined scores,no recorded loss-of-function mechanism
+SQSTM1,urn:mavedb:00000256-a-1,00000256,1669,0,CC0,SQSTM1 trypsin digestion,no recorded loss-of-function mechanism
+SQSTM1,urn:mavedb:00000256-a-2,00000256,1669,0,CC0,SQSTM1 chymotrypsin digestion,no recorded loss-of-function mechanism
+SQSTM1,urn:mavedb:00000379-0-1,00000379,832,0,CC0,Sqstm1 combined scores,target not human
+SQSTM1,urn:mavedb:00000379-a-1,00000379,832,0,CC0,Sqstm1 trypsin digestion,target not human
+SQSTM1,urn:mavedb:00000379-a-2,00000379,832,0,CC0,Sqstm1 chymotrypsin digestion,target not human
+SQSTM1,urn:mavedb:00001077-a-1,00001077,1041,0,CC0,"SQSTM1 Sequestosome-1, UBA domain domainome 1.0",no recorded loss-of-function mechanism
+SQSTM1,urn:mavedb:00001078-a-1,00001078,1041,0,CC0,"SQSTM1 Zinc finger, ZZ-type domain domainome 1.0",no recorded loss-of-function mechanism
+SRC,urn:mavedb:00000041-a-1,00000041,3506,0,CC0,Amino acid scores for Src CD,no recorded loss-of-function mechanism
+SRC,urn:mavedb:00000041-b-1,00000041,360,0,CC0,Deep mutational scan of Src SH4,no recorded loss-of-function mechanism
+SRC,urn:mavedb:00000192-0-1,00000192,1576,0,CC0,SRC combined scores,target not human
+SRC,urn:mavedb:00000192-a-1,00000192,1576,0,CC0,SRC trypsin digestion,target not human
+SRC,urn:mavedb:00000192-a-2,00000192,1576,0,CC0,SRC chymotrypsin digestion,target not human
+SRC,urn:mavedb:00000409-0-1,00000409,2631,0,CC0,SRC combined scores,target not human
+SRC,urn:mavedb:00000409-a-1,00000409,2631,0,CC0,SRC trypsin digestion,target not human
+SRC,urn:mavedb:00000409-a-2,00000409,2631,0,CC0,SRC chymotrypsin digestion,target not human
+SRC,urn:mavedb:00000410-0-1,00000410,1299,0,CC0,SRC (P51S) combined scores,target not human
+SRC,urn:mavedb:00000410-a-1,00000410,1299,0,CC0,SRC (P51S) trypsin digestion,target not human
+SRC,urn:mavedb:00000410-a-2,00000410,1299,0,CC0,SRC (P51S) chymotrypsin digestion,target not human
+SRC,urn:mavedb:00000411-0-1,00000411,1301,0,CC0,SRC (W37A) combined scores,target not human
+SRC,urn:mavedb:00000411-a-1,00000411,1301,0,CC0,SRC (W37A) trypsin digestion,target not human
+SRC,urn:mavedb:00000411-a-2,00000411,1301,0,CC0,SRC (W37A) chymotrypsin digestion,target not human
+SRC,urn:mavedb:00001079-a-1,00001079,1141,0,CC0,SRC SH3 domain domainome 1.0,no recorded loss-of-function mechanism
+SRGAP1,urn:mavedb:00001080-a-1,00001080,1161,0,CC0,SRGAP1 SH3 domain domainome 1.0,no recorded loss-of-function mechanism
+STIM1,urn:mavedb:00001221-a-1,00001221,756,0,CC0,STIM1 cEFhand DMS (Standard LP cells),no recorded loss-of-function mechanism
+STIM1,urn:mavedb:00001221-a-2,00001221,756,0,CC0,STIM1 cEFhand DMS - Knockout LP cells,no recorded loss-of-function mechanism
+STOX1,urn:mavedb:00001084-a-1,00001084,1561,0,CC0,"STOX1 Storkhead-box protein, winged-helix domain domainome 1.0",no recorded loss-of-function mechanism
+TARDBP,urn:mavedb:00000060-a-1,00000060,704,0,CC0,TDP-43 toxicity,not a plain missense assay
+TARDBP,urn:mavedb:00000060-a-2,00000060,714,0,CC0,TDP-43 toxicity,not a plain missense assay
+TARDBP,urn:mavedb:00001090-a-1,00001090,1441,0,CC0,"TARDBP TAR DNA-binding protein 43, N-terminal domain domainome 1.0",no recorded loss-of-function mechanism
+TECR,urn:mavedb:00000067-a-1,00000067,4235,0,CC0,TECR variant effect map score set,no recorded loss-of-function mechanism
+TERT,urn:mavedb:00000031-a-1,00000031,975,0,CC0,"Saturation mutagenesis MPRA of TERT promoter, HEK",not protein coding
+TERT,urn:mavedb:00000031-b-1,00000031,973,0,CC0,"Saturation mutagenesis MPRA of TERT promoter, GBM",not protein coding
+TERT,urn:mavedb:00000031-c-1,00000031,974,0,CC0,"Saturation mutagenesis MPRA of TERT promoter, GBM siRNA knockdown",not protein coding
+TERT,urn:mavedb:00000031-d-1,00000031,974,0,CC0,"Saturation mutagenesis MPRA of TERT promoter, GBM siRNA control",not protein coding
+TFG,urn:mavedb:00001102-a-1,00001102,1741,0,CC0,TFG PB1 domain domainome 1.0,no recorded loss-of-function mechanism
+TP53,urn:mavedb:00000068-a-1,00000068,8274,1,CC0,Mutated p53 paired with wildtype under nutlin-3,gain-of-function or drug assay
+TP53,urn:mavedb:00000068-b-1,00000068,8274,1,CC0,Mutated p53 with nutlin-3,gain-of-function or drug assay
+TP53,urn:mavedb:00000068-c-1,00000068,8274,1,CC0,Mutated p53 with etoposide,gain-of-function or drug assay
+TP53,urn:mavedb:00001234-a-1,00001234,2314,1,CC0,Scores from arrayed yeast-based assay of TP53 p21WAF1 promoter,not a plain missense assay
+TP53,urn:mavedb:00001234-b-1,00001234,2314,1,CC0,Scores from arrayed yeast-based assay of TP53 MDM2 promoter,not a plain missense assay
+TP53,urn:mavedb:00001234-c-1,00001234,2314,1,CC0,Scores from arrayed yeast-based assay of TP53 BAX promoter,not a plain missense assay
+TP53,urn:mavedb:00001234-d-1,00001234,2314,1,CC0,Arrayed yeast-based assay of TP53 h1433snWT promoter,not a plain missense assay
+TP53,urn:mavedb:00001234-e-1,00001234,2314,1,CC0,Scores from arrayed yeast-based assay of TP53 p53AIP1 promoter,not a plain missense assay
+TP53,urn:mavedb:00001234-f-1,00001234,2314,1,CC0,Scores from arrayed yeast-based assay of TP53 GADD45 promoter,not a plain missense assay
+TP53,urn:mavedb:00001234-g-1,00001234,2314,1,CC0,Scores from arrayed yeast-based assay of TP53 Noxa promoter,not a plain missense assay
+TP53,urn:mavedb:00001234-h-1,00001234,2314,1,CC0,Scores from arrayed yeast-based assay of TP53 p53R2 promoter,not a plain missense assay
+TP53,urn:mavedb:00001235-a-1,00001235,7893,1,CC0,Scores from Nutlin-3a treatment of TP53 variant-expressing K562 reporter cells,gain-of-function or drug assay
+TP53,urn:mavedb:00001236-0-1,00001236,7893,1,CC0,Combined score from naive Bayes classifier for TP53,not a plain missense assay
+TP53,urn:mavedb:00001245-a-1,00001245,465,1,CC0,TP53 ABE8e tiling screen with activity based selection (Etoposide arm),several targets
+TP53,urn:mavedb:00001245-a-2,00001245,518,1,CC0,TP53 TadCBEd base editing tiling screen with activity based selection (Etoposide arm),several targets
+TPK1,urn:mavedb:00000001-d-2,00000001,4860,0,CC0,TPK1 imputed and refined,not a plain missense assay
+TRIM36,urn:mavedb:00001116-a-1,00001116,901,0,CC0,TRIM36 B-box-type zinc finger domain domainome 1.0,no recorded loss-of-function mechanism
+TRIM44,urn:mavedb:00001118-a-1,00001118,901,0,CC0,TRIM44 B-box-type zinc finger domain domainome 1.0,no recorded loss-of-function mechanism
+TSC2,urn:mavedb:00001267-a-1,00001267,3605,1,CC0,TSC2 Tuberin Domain Scores,part of a combined set
+TSC2,urn:mavedb:00001267-a-3,00001267,3765,1,CC0,TSC2 Tuberin Domain Updated Scores,part of a combined set
+TSC2,urn:mavedb:00001267-b-1,00001267,5648,1,CC0,TSC2 RapGAP Domain Scores,part of a combined set
+TSC2,urn:mavedb:00001267-b-3,00001267,5731,1,CC0,TSC2 RapGAP Domain Updated Scores,part of a combined set
+UBTF,urn:mavedb:00000629-0-1,00000629,1082,0,CC0,UBTF combined scores,no recorded loss-of-function mechanism
+UBTF,urn:mavedb:00000629-a-1,00000629,1082,0,CC0,UBTF trypsin digestion,no recorded loss-of-function mechanism
+UBTF,urn:mavedb:00000629-a-2,00000629,1082,0,CC0,UBTF chymotrypsin digestion,no recorded loss-of-function mechanism
+UBTF,urn:mavedb:00001128-a-1,00001128,1241,0,CC0,UBTF High mobility group box domain domainome 1.0,no recorded loss-of-function mechanism
+VAX1,urn:mavedb:00001134-a-1,00001134,1121,0,CC0,VAX1 Homeobox domain domainome 1.0,no recorded loss-of-function mechanism
+VKORC1,urn:mavedb:00000078-a-1,00000078,747,0,CC0,VKOR carboxylation activity,no recorded loss-of-function mechanism
+VKORC1,urn:mavedb:00000078-b-1,00000078,2911,0,CC0,VKOR protein stability,no recorded loss-of-function mechanism
+XRCC2,urn:mavedb:00001264-a-2,00001264,3733,0,CC0,Saturation genome editing of XRCC2 scores,no recorded loss-of-function mechanism
+YY1,urn:mavedb:00001152-a-1,00001152,481,0,CC0,YY1 Zinc finger C2H2-type domain domainome 1.0,no recorded loss-of-function mechanism
+ZBTB20,urn:mavedb:00001153-a-1,00001153,441,0,CC0,ZBTB20 Zinc finger C2H2-type domain domainome 1.0,no recorded loss-of-function mechanism
+ZBTB20,urn:mavedb:00001154-a-1,00001154,441,0,CC0,ZBTB20 Zinc finger C2H2-type domain domainome 1.0,no recorded loss-of-function mechanism
+ZBTB20,urn:mavedb:00001155-a-1,00001155,441,0,CC0,ZBTB20 Zinc finger C2H2-type domain domainome 1.0,no recorded loss-of-function mechanism
+ZNF408,urn:mavedb:00001189-a-1,00001189,421,0,CC0,ZNF408 Zinc finger C2H2-type domain domainome 1.0,no recorded loss-of-function mechanism

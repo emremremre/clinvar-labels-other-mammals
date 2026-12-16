@@ -1,0 +1,244 @@
+gene,urn,study,n_variants,lof_only,licence,title
+ADAR,urn:mavedb:00000680-a-1,00000680,1301,0,CC0,ADAR Z-alpha domain domainome 1.0
+ADAR,urn:mavedb:00000681-a-1,00000681,1261,0,CC0,ADAR Z-alpha domain domainome 1.0
+ADSL,urn:mavedb:00001257-0-1,00001257,8901,0,CC0,ADSL Estimated Enzyme Activities
+AGXT,urn:mavedb:00001301-a-1,00001301,7839,1,CC0,AGXT complementation assay *1_b
+AGXT,urn:mavedb:00001301-a-2,00001301,7466,1,CC0,AGXT complementation assay *1_B
+AGXT,urn:mavedb:00001301-a-3,00001301,7893,1,CC0,AGXT complementation assay *2_b
+AGXT,urn:mavedb:00001301-a-4,00001301,7875,1,CC0,AGXT complementation assay *2_B
+AHI1,urn:mavedb:00000683-a-1,00000683,1141,1,CC0,AHI1 SH3 domain domainome 1.0
+AICDA,urn:mavedb:00000106-a-1,00000106,231,0,CC0,Deaminase activity of AID in generation 1
+AICDA,urn:mavedb:00000106-b-1,00000106,231,0,CC0,Deaminase activity of AID in generation 2
+AICDA,urn:mavedb:00000106-c-1,00000106,231,0,CC0,Deaminase activity of AID in generation 3
+ALX3,urn:mavedb:00000685-a-1,00000685,1121,1,CC0,ALX3 Homeobox domain domainome 1.0
+ALX4,urn:mavedb:00000324-0-1,00000324,1726,1,CC0,ALX4 combined scores
+ALX4,urn:mavedb:00000686-a-1,00000686,1121,1,CC0,ALX4 Homeobox domain domainome 1.0
+ANKS6,urn:mavedb:00000691-a-1,00000691,1261,0,CC0,ANKS6 Sterile alpha motif domain domainome 1.0
+AR,urn:mavedb:00000697-a-1,00000697,1521,0,CC0,"AR Zinc finger, nuclear hormone receptor-type domain domainome 1.0"
+ARX,urn:mavedb:00000696-a-1,00000696,1121,1,CC0,ARX Homeobox domain domainome 1.0
+ASPA,urn:mavedb:00000657-a-1,00000657,6152,1,CC0,Aspartoacylase (ASPA) cellular abundance
+ATP7B,urn:mavedb:00000360-0-1,00000360,1444,0,CC0,ATP7B combined scores
+BAG3,urn:mavedb:00000703-a-1,00000703,981,0,CC0,BAG3 WW domain domainome 1.0
+BAP1,urn:mavedb:00000662-0-1,00000662,18108,0,CC BY 4.0,BAP1 SGE
+BARD1,urn:mavedb:00001250-a-3,00001250,10899,1,CC0,Saturation Genome Editing of BARD1 scores
+BPTF,urn:mavedb:00000707-a-1,00000707,1141,1,CC0,"BPTF Zinc finger, PHD-finger domain domainome 1.0"
+BRCA1,urn:mavedb:00000003-a-1,00000003,20724,1,CC0,Enrich2 nucleotide variant scores for BRCA1 E3
+BRCA1,urn:mavedb:00000003-a-2,00000003,12316,1,CC0,Enrich2 amino acid variant scores for BRCA1 E3
+BRCA1,urn:mavedb:00000003-b-1,00000003,20724,1,CC0,Enrich2 nucleotide variant scores for BRCA1 Y2H
+BRCA1,urn:mavedb:00000003-b-2,00000003,12316,1,CC0,Enrich2 amino acid variant scores for BRCA1 Y2H
+BRCA1,urn:mavedb:00000081-a-1,00000081,1061,1,CC0,BRCA1 RING and BRCT domains depletion scores
+BRCA1,urn:mavedb:00000081-a-2,00000081,2820,1,CC0,BRCA1 RING and BRCT domains mean HDR fluorescence score
+BRCA1,urn:mavedb:00000097-0-2,00000097,3893,1,CC0,BRCA1 SGE Normalized Scores
+BRCA1,urn:mavedb:00001222-a-2,00001222,1427,1,CC0,Scores from growth assay of BRCA1 variants
+BRCA1,urn:mavedb:00001222-b-2,00001222,2271,1,CC0,Scores from multiplexed functional assay of BRCA1 variants
+BTK,urn:mavedb:00000183-0-1,00000183,2005,0,CC0,BTK combined scores
+BTK,urn:mavedb:00000710-a-1,00000710,1181,0,CC0,BTK SH3 domain domainome 1.0
+CASK,urn:mavedb:00000715-a-1,00000715,1641,0,CC0,CASK PDZ domain domainome 1.0
+CBS,urn:mavedb:00000005-a-5,00000005,11478,1,CC0,CBS low-B6
+CBS,urn:mavedb:00000005-a-6,00000005,10802,1,CC0,CBS high-B6
+CHD4,urn:mavedb:00000724-a-1,00000724,1061,1,CC0,CHD4 Chromo domain domainome 1.0
+CHD4,urn:mavedb:00000725-a-1,00000725,1061,1,CC0,"CHD4 Zinc finger, PHD-finger domain domainome 1.0"
+CHD4,urn:mavedb:00000726-a-1,00000726,1061,1,CC0,"CHD4 Zinc finger, PHD-finger domain domainome 1.0"
+CHD7,urn:mavedb:00000730-a-1,00000730,841,1,CC0,CHD7 BRK domain domainome 1.0
+CHEK2,urn:mavedb:00001205-a-1,00001205,8847,1,CC0,CHEK2 Yeast Complementation in MMS
+CHEK2,urn:mavedb:00001280-a-1,00001280,3912,1,CC0,CHEK2_McCarthy_Leo
+CRX,urn:mavedb:00000736-a-1,00000736,1121,0,CC0,CRX Homeobox domain domainome 1.0
+CRX,urn:mavedb:00001227-a-2,00001227,5284,0,CC0,Scores from deep mutational scanning CRX transcription factor in HEK 293-derived cells
+CRYBB1,urn:mavedb:00000739-a-1,00000739,1741,1,CC0,CRYBB1 Beta/gamma crystallin domain domainome 1.0
+CRYBB2,urn:mavedb:00000740-a-1,00000740,1681,1,CC0,CRYBB2 Beta/gamma crystallin domain domainome 1.0
+CRYGC,urn:mavedb:00000745-a-1,00000745,1601,1,CC0,CRYGC Beta/gamma crystallin domain domainome 1.0
+CRYGC,urn:mavedb:00000746-a-1,00000746,1521,1,CC0,CRYGC Beta/gamma crystallin domain domainome 1.0
+CRYGD,urn:mavedb:00000747-a-1,00000747,1621,1,CC0,CRYGD Beta/gamma crystallin domain domainome 1.0
+CRYGS,urn:mavedb:00000748-a-1,00000748,1621,1,CC0,CRYGS Beta/gamma crystallin domain domainome 1.0
+CTCF,urn:mavedb:00001262-a-3,00001262,7766,1,CC0,Saturation Genome Editing of CTCF scores
+DBT,urn:mavedb:00000763-a-1,00000763,881,1,CC0,DBT Peripheral subunit-binding domain domainome 1.0
+DDHD2,urn:mavedb:00000764-a-1,00000764,1181,1,CC0,DDHD2 Sterile alpha motif domain domainome 1.0
+DLG3,urn:mavedb:00000766-a-1,00000766,1701,1,CC0,DLG3 PDZ domain domainome 1.0
+DLG3,urn:mavedb:00000767-a-1,00000767,1821,1,CC0,DLG3 PDZ domain domainome 1.0
+EP300,urn:mavedb:00000794-a-1,00000794,1681,1,CC0,"EP300 Coactivator CBP, KIX domain domainome 1.0"
+ESRRB,urn:mavedb:00000801-a-1,00000801,1541,1,CC0,"ESRRB Zinc finger, nuclear hormone receptor-type domain domainome 1.0"
+F9,urn:mavedb:00001200-a-1,00001200,9682,0,CC0,F9 MultiStEP strep II tag scores
+F9,urn:mavedb:00001200-b-1,00001200,9682,0,CC0,F9 MultiStEP heavy chain scores
+F9,urn:mavedb:00001200-c-1,00001200,9682,0,CC0,F9 MultiSTEP light chain scores
+F9,urn:mavedb:00001200-d-1,00001200,9682,0,CC0,F9 MultiSTEP F9 Gla domain scores
+F9,urn:mavedb:00001200-e-1,00001200,9682,0,CC0,F9 MultiSTEP pan-Gla domain scores
+FADD,urn:mavedb:00000803-a-1,00000803,1721,0,CC0,FADD Death effector domain domainome 1.0
+FEZF1,urn:mavedb:00000808-a-1,00000808,441,1,CC0,FEZF1 Zinc finger C2H2-type domain domainome 1.0
+FHL1,urn:mavedb:00000809-a-1,00000809,1201,1,CC0,"FHL1 Zinc finger, LIM-type domain domainome 1.0"
+FHL1,urn:mavedb:00000810-a-1,00000810,1121,1,CC0,"FHL1 Zinc finger, LIM-type domain domainome 1.0"
+FKRP,urn:mavedb:00001197-a-5,00001197,4455,1,CC BY 4.0,FKRP variants effects on alpha-DG glycosylation
+FLNB,urn:mavedb:00000813-a-1,00000813,1801,0,CC0,FLNB Filamin/ABP280 repeat-like domain domainome 1.0
+FLNB,urn:mavedb:00000814-a-1,00000814,1561,0,CC0,FLNB Filamin/ABP280 repeat-like domain domainome 1.0
+FLNB,urn:mavedb:00000815-a-1,00000815,1801,0,CC0,FLNB Filamin/ABP280 repeat-like domain domainome 1.0
+FMR1,urn:mavedb:00000816-a-1,00000816,1321,0,CC0,"FMR1 K Homology domain, type 1 domainome 1.0"
+FRMPD4,urn:mavedb:00000819-a-1,00000819,1601,1,CC0,FRMPD4 PDZ domain domainome 1.0
+GATAD2B,urn:mavedb:00000826-a-1,00000826,821,1,CC0,"GATAD2B Zinc finger, GATA-type domain domainome 1.0"
+GCK,urn:mavedb:00000096-a-1,00000096,9362,0,CC0,GCK activity measured by complementation
+GCK,urn:mavedb:00000096-b-1,00000096,9201,0,CC0,GCK variant abundance measured by DHFR-PCA
+GCK,urn:mavedb:00001247-a-1,00001247,8387,0,CC0,GCK Y2H
+GLI2,urn:mavedb:00000831-a-1,00000831,501,1,CC0,GLI2 Zinc finger C2H2-type domain domainome 1.0
+GLI3,urn:mavedb:00000832-a-1,00000832,501,0,CC0,GLI3 Zinc finger C2H2-type domain domainome 1.0
+GLIS3,urn:mavedb:00000833-a-1,00000833,481,1,CC0,GLIS3 Zinc finger C2H2-type domain domainome 1.0
+GLIS3,urn:mavedb:00000834-a-1,00000834,461,1,CC0,GLIS3 Zinc finger C2H2-type domain domainome 1.0
+GRIP1,urn:mavedb:00000836-a-1,00000836,1821,1,CC0,GRIP1 PDZ domain domainome 1.0
+HERC2,urn:mavedb:00000846-a-1,00000846,1521,1,CC0,HERC2 CPH domain domainome 1.0
+HESX1,urn:mavedb:00000847-a-1,00000847,1121,1,CC0,HESX1 Homeobox domain domainome 1.0
+HMBS,urn:mavedb:00000108-0-1,00000108,6590,0,CC0,Missense variant effect map for human HMBS
+HNRNPK,urn:mavedb:00000849-a-1,00000849,1481,1,CC0,"HNRNPK K Homology domain, type 1 domainome 1.0"
+HNRNPU,urn:mavedb:00000852-a-1,00000852,821,1,CC0,HNRNPU SAP domain domainome 1.0
+INSR,urn:mavedb:00001239-a-1,00001239,19100,0,CC0,Insulin Signalling Assay
+INSR,urn:mavedb:00001239-a-2,00001239,19100,0,CC0,mAb 83-07 Binding Assay
+INSR,urn:mavedb:00001239-a-3,00001239,19100,0,CC0,mAb 83-14 Binding Assay
+INSR,urn:mavedb:00001239-a-4,00001239,19100,0,CC0,mAb 83-14 Stimulated Signalling
+INSR,urn:mavedb:00001239-a-5,00001239,19100,0,CC0,mAb 83-07 Stimulated Signalling
+INSR,urn:mavedb:00001239-a-6,00001239,19100,0,CC0,Insulin Binding Assay
+INSR,urn:mavedb:00001239-a-7,00001239,19100,0,CC0,Cell Surface Expression Assay
+ITK,urn:mavedb:00000858-a-1,00000858,1181,1,CC0,ITK SH3 domain domainome 1.0
+JAG1,urn:mavedb:00001198-a-1,00001198,2832,1,CC0,JAG1  Membrane Expression 
+KCNH2,urn:mavedb:00001216-a-1,00001216,22806,0,CC0,KCNH2 MAVE Trafficking Scores
+KCNH2,urn:mavedb:00001229-a-2,00001229,231,0,CC0,Scores from cell surface localization assay of KCNH2
+KCNH2,urn:mavedb:00001231-a-2,00001231,22824,0,CC0,Scores from cell surface expression deep mutational scan of KCNH2 in HEK293T cells
+KCNQ1,urn:mavedb:00001319-a-1,00001319,13403,0,CC0,KCNQ1 function scores (WT co-expression)
+KCNQ1,urn:mavedb:00001320-a-1,00001320,13403,0,CC0,KCNQ1 function scores (variant-only)
+KCNQ1,urn:mavedb:00001321-a-1,00001321,13403,0,CC0,KCNQ1 surface abundance scores (variant-only)
+KCNQ1,urn:mavedb:00001322-a-1,00001322,13403,0,CC0,KCNQ1 surface abundance scores (WT co-expression)
+KCNQ2,urn:mavedb:00000664-a-1,00000664,301,0,CC0,1. Current densities at +40 mV of 301 missense variants expressed in CHO cells alone
+KCNQ2,urn:mavedb:00000664-a-3,00000664,301,0,CC0,3. Current densities at -40 mV of 301 missense variants expressed in CHO cells alone
+KCNQ2,urn:mavedb:00000664-a-4,00000664,301,0,CC0,4. Current densities at +40 mV of 301 missense variants co-expressed with wild-type KCNQ2 in CHO cells
+KCNQ2,urn:mavedb:00000664-a-5,00000664,245,0,CC0,5. V1/2 of 245 missense variants co-expressed with wild-type KCNQ2 in CHO cells
+KCNQ2,urn:mavedb:00000664-a-6,00000664,301,0,CC0,6. Current densities at -40 mV of 301 missense variants co-expressed with wild-type KCNQ2 in CHO cells
+KDM1A,urn:mavedb:00000866-a-1,00000866,1581,0,CC0,KDM1A SWIRM domain domainome 1.0
+KDM5C,urn:mavedb:00000869-a-1,00000869,1101,1,CC0,"KDM5C Zinc finger, PHD-finger domain domainome 1.0"
+LARGE1,urn:mavedb:00001254-a-1,00001254,6804,1,CC BY 4.0,LARGE1 variants effects on alpha-DG glycosylation
+LDLR,urn:mavedb:00001269-a-1,00001269,17390,1,CC0,LDLR missense variant effects on LDL uptake.
+LDLR,urn:mavedb:00001269-b-1,00001269,16796,1,CC0,LDLR missense variant effects on LDLR cell-surface abundance.
+LDLR,urn:mavedb:00001269-c-1,00001269,7586,1,CC0,LDLR missense variant effects on LDL uptake with VLDL.
+LMNA,urn:mavedb:00001243-a-1,00001243,1766,0,CC0,LMNA Variant Imaging in U2OS Cells
+LMNA,urn:mavedb:00001333-a-1,00001333,17882,0,CC0,LMNA protein abundance in cardiomyocytes
+LMNA,urn:mavedb:00001333-a-3,00001333,17882,0,CC0,LMNA protein abundance in hiPSCs (N-terminal antibody)
+LMNA,urn:mavedb:00001333-a-4,00001333,17882,0,CC0,VCM fitness
+LMNA,urn:mavedb:00001333-a-5,00001333,17882,0,CC0,LMNA protein abundance in hiPSCs (C-terminal antibody)
+MAP3K20,urn:mavedb:00000891-a-1,00000891,1681,1,CC0,MAP3K20 Sterile alpha motif domain domainome 1.0
+MECP2,urn:mavedb:00000895-a-1,00000895,1441,0,CC0,MECP2 Methyl-CpG DNA binding domain domainome 1.0
+MID1,urn:mavedb:00000899-a-1,00000899,861,1,CC0,MID1 B-box-type zinc finger domain domainome 1.0
+MLH1,urn:mavedb:00001218-a-1,00001218,5056,1,CC0,Cellular abundance of MLH1
+MLH1,urn:mavedb:00001218-a-2,00001218,5056,1,CC0,PMS2 interaction of MLH1
+MSH2,urn:mavedb:00000050-a-1,00000050,17746,1,CC0,MSH2 LOF scores (HAP1)
+MSX1,urn:mavedb:00000910-a-1,00000910,1121,1,CC0,MSX1 Homeobox domain domainome 1.0
+MSX2,urn:mavedb:00000911-a-1,00000911,1121,0,CC0,MSX2 Homeobox domain domainome 1.0
+MTHFR,urn:mavedb:00000049-a-1,00000049,13704,1,CC0,MTHFR at 100ug/ml folate in WT background
+MTHFR,urn:mavedb:00000049-a-2,00000049,13690,1,CC0,MTHFR at 25ug/ml folate in A222V background
+MTHFR,urn:mavedb:00000049-a-3,00000049,13690,1,CC0,MTHFR at 100ug/ml folate in A222V background
+MTHFR,urn:mavedb:00000049-a-4,00000049,13704,1,CC0,MTHFR at 12ug/ml folate in WT background
+MTHFR,urn:mavedb:00000049-a-5,00000049,13690,1,CC0,MTHFR at 12ug/ml folate in A222V background
+MTHFR,urn:mavedb:00000049-a-6,00000049,13704,1,CC0,MTHFR at 25ug/ml folate in WT background
+MTHFR,urn:mavedb:00000049-a-7,00000049,12538,1,CC0,MTHFR at 200ug/ml folate in WT background
+MTHFR,urn:mavedb:00000049-a-8,00000049,12141,1,CC0,MTHFR at 200ug/ml folate in A222V background
+MYO1E,urn:mavedb:00000917-a-1,00000917,1161,0,CC0,MYO1E SH3 domain domainome 1.0
+MYOCD,urn:mavedb:00000918-a-1,00000918,881,1,CC0,MYOCD SAP domain domainome 1.0
+NCF1,urn:mavedb:00000925-a-1,00000925,1321,1,CC0,NCF1 SH3 domain domainome 1.0
+NCF2,urn:mavedb:00000926-a-1,00000926,1501,1,CC0,NCF2 PB1 domain domainome 1.0
+NCF2,urn:mavedb:00000927-a-1,00000927,1181,1,CC0,NCF2 SH3 domain domainome 1.0
+NCF2,urn:mavedb:00000928-a-1,00000928,1201,1,CC0,NCF2 SH3 domain domainome 1.0
+NEB,urn:mavedb:00000930-a-1,00000930,1221,1,CC0,NEB SH3 domain domainome 1.0
+NPHP1,urn:mavedb:00000186-0-1,00000186,1660,1,CC0,NPHP1 combined scores
+NPHP1,urn:mavedb:00000187-0-1,00000187,1301,1,CC0,NPHP1 (F13S) combined scores
+NPHP1,urn:mavedb:00000188-0-1,00000188,1301,1,CC0,NPHP1 (V29A) combined scores
+NPHP1,urn:mavedb:00000936-a-1,00000936,1201,1,CC0,NPHP1 SH3 domain domainome 1.0
+NR2F1,urn:mavedb:00000938-a-1,00000938,1541,1,CC0,"NR2F1 Zinc finger, nuclear hormone receptor-type domain domainome 1.0"
+NR3C2,urn:mavedb:00000940-a-1,00000940,1521,0,CC0,"NR3C2 Zinc finger, nuclear hormone receptor-type domain domainome 1.0"
+OTC,urn:mavedb:00000112-a-1,00000112,1570,1,CC BY-NC-SA 4.0,SNV-accessible missense variant scores for OTC
+OTX2,urn:mavedb:00000942-a-1,00000942,1121,1,CC0,OTX2 Homeobox domain domainome 1.0
+PALB2,urn:mavedb:00001259-a-2,00001259,12851,1,CC0,Saturation Genome Editing of PALB2 scores
+PALB2,urn:mavedb:00001278-a-1,00001278,7100,1,CC0,Scores from site-saturation functional screen of PALB2 missense variants in mES cells
+PAX6,urn:mavedb:00000665-a-1,00000665,7764,0,CC BY 4.0,pax6_le9_geneticin
+PAX6,urn:mavedb:00000665-b-1,00000665,7391,0,CC0,pax6_blx_geneticin
+PAX6,urn:mavedb:00000665-c-1,00000665,7819,0,CC0,pax6_le9_no_geneticin
+PAX6,urn:mavedb:00000665-d-1,00000665,7370,0,CC0,pax6_blx_no_geneticin
+PAX6,urn:mavedb:00000949-a-1,00000949,1101,0,CC0,PAX6 Homeobox domain domainome 1.0
+PDHX,urn:mavedb:00000955-a-1,00000955,941,1,CC0,PDHX Peripheral subunit-binding domain domainome 1.0
+PHOX2A,urn:mavedb:00000959-a-1,00000959,1121,1,CC0,PHOX2A Homeobox domain domainome 1.0
+PITX2,urn:mavedb:00000295-0-1,00000295,1466,0,CC0,PITX2 homeodomain combined scores
+PITX2,urn:mavedb:00000296-0-1,00000296,2224,0,CC0,PITX2 homeodomain (R24H mutant) combined scores
+POU1F1,urn:mavedb:00000966-a-1,00000966,1381,1,CC0,POU1F1 POU-specific domain domainome 1.0
+POU3F4,urn:mavedb:00000975-a-1,00000975,1121,0,CC0,POU3F4 Homeobox domain domainome 1.0
+POU4F3,urn:mavedb:00000978-a-1,00000978,1441,0,CC0,POU4F3 POU-specific domain domainome 1.0
+PRDM5,urn:mavedb:00000986-a-1,00000986,461,1,CC0,PRDM5 Zinc finger C2H2-type domain domainome 1.0
+PRKN,urn:mavedb:00000114-a-1,00000114,9220,0,CC0,Parkin (PRKN) cellular abundance
+PRKN,urn:mavedb:00001281-a-1,00001281,9205,0,CC0,PRKN abundance MAVE
+PRKN,urn:mavedb:00001281-a-2,00001281,9176,0,CC0,PRKN pSer65-Ub MAVE
+PROP1,urn:mavedb:00000989-a-1,00000989,1121,1,CC0,PROP1 Homeobox domain domainome 1.0
+PSAT1,urn:mavedb:00000107-a-1,00000107,200,1,CC BY-NC-SA 4.0,PSAT1 200 Solid Growth Assay
+PSAT1,urn:mavedb:00000107-b-1,00000107,1914,1,CC BY-NC-SA 4.0,A SNV-accessible mutational scan of human PSAT1 using functional complementation in yeast.
+PTEN,urn:mavedb:00000013-a-1,00000013,4409,1,CC0,PTEN VAMP-seq
+PTEN,urn:mavedb:00000054-a-1,00000054,8681,1,CC0,PTEN lipid phosphatase scores
+PTEN,urn:mavedb:00000101-a-1,00000101,4514,1,CC0,PTEN VAMP-seq Fill-in
+PTEN,urn:mavedb:00000102-0-1,00000102,5477,1,CC0,PTEN VAMP-seq Combined
+PTEN,urn:mavedb:00001244-a-1,00001244,1228,1,CC0,PTEN Variant Imaging in Neurons
+PTEN,urn:mavedb:00001244-b-1,00001244,1228,1,CC0,PTEN VIS-seq in hiPSCs
+RAD51C,urn:mavedb:00000673-0-1,00000673,9188,0,CC BY 4.0,RAD51C SGE
+RAD51D,urn:mavedb:00001260-a-2,00001260,5410,1,CC0,Saturation Genome Editing of RAD51D scores
+RAG2,urn:mavedb:00001003-a-1,00001003,1541,1,CC0,"RAG2 Recombination activating protein 2, PHD domain domainome 1.0"
+RARB,urn:mavedb:00001006-a-1,00001006,1541,0,CC0,"RARB Zinc finger, nuclear hormone receptor-type domain domainome 1.0"
+RASA1,urn:mavedb:00000329-0-1,00000329,3732,1,CC0,RASA1 combined scores
+RASA1,urn:mavedb:00001007-a-1,00001007,1221,1,CC0,RASA1 SH3 domain domainome 1.0
+RBCK1,urn:mavedb:00001010-a-1,00001010,861,1,CC0,RBCK1 IBR domain domainome 1.0
+RERE,urn:mavedb:00001015-a-1,00001015,841,1,CC0,"RERE Zinc finger, GATA-type domain domainome 1.0"
+RHO,urn:mavedb:00000099-a-1,00000099,211,0,CC0,Rhodopsin surface expression
+RHO,urn:mavedb:00001275-a-1,00001275,7246,0,CC0,RHO surface trafficking DMS scores (Method 1)
+RHO,urn:mavedb:00001275-a-2,00001275,7244,0,CC0,RHO membrane proximity DMS scores (Method 2)
+SALL4,urn:mavedb:00001032-a-1,00001032,441,1,CC0,SALL4 Zinc finger C2H2-type domain domainome 1.0
+SALL4,urn:mavedb:00001033-a-1,00001033,441,1,CC0,SALL4 Zinc finger C2H2-type domain domainome 1.0
+SALL4,urn:mavedb:00001034-a-1,00001034,441,1,CC0,SALL4 Zinc finger C2H2-type domain domainome 1.0
+SATB2,urn:mavedb:00001041-a-1,00001041,1541,1,CC0,SATB2 CUT domain domainome 1.0
+SATB2,urn:mavedb:00001042-a-1,00001042,1501,1,CC0,SATB2 CUT domain domainome 1.0
+SBDS,urn:mavedb:00001284-a-1,00001284,3315,1,CC0,Saturation Genome Editing for SBDS Scores
+SCN5A,urn:mavedb:00000098-a-2,00000098,252,0,CC0,SCN5A response to veratridine+brevetoxin+ouabain mixture
+SETD2,urn:mavedb:00001044-a-1,00001044,981,0,CC0,SETD2 WW domain domainome 1.0
+SH3PXD2B,urn:mavedb:00001046-a-1,00001046,1181,1,CC0,SH3PXD2B SH3 domain domainome 1.0
+SH3PXD2B,urn:mavedb:00001047-a-1,00001047,1101,1,CC0,SH3PXD2B SH3 domain domainome 1.0
+SHOX,urn:mavedb:00001048-a-1,00001048,1121,1,CC0,SHOX Homeobox domain domainome 1.0
+SIX1,urn:mavedb:00001050-a-1,00001050,1001,0,CC0,SIX1 Homeobox domain domainome 1.0
+SIX3,urn:mavedb:00001052-a-1,00001052,1021,1,CC0,SIX3 Homeobox domain domainome 1.0
+SIX6,urn:mavedb:00001053-a-1,00001053,1021,1,CC0,SIX6 Homeobox domain domainome 1.0
+SMARCA4,urn:mavedb:00001055-a-1,00001055,861,0,CC0,SMARCA4 BRK domain domainome 1.0
+SMARCB1,urn:mavedb:00001056-a-1,00001056,1361,0,CC0,SMARCB1 SNF5/SMARCB1/INI1 domain domainome 1.0
+SMARCE1,urn:mavedb:00001059-a-1,00001059,1341,0,CC0,SMARCE1 High mobility group box domain domainome 1.0
+SOX11,urn:mavedb:00001063-a-1,00001063,1361,0,CC0,SOX11 High mobility group box domain domainome 1.0
+SOX2,urn:mavedb:00001066-a-1,00001066,1361,1,CC0,SOX2 High mobility group box domain domainome 1.0
+SOX3,urn:mavedb:00001068-a-1,00001068,1361,0,CC0,SOX3 High mobility group box domain domainome 1.0
+SOX5,urn:mavedb:00001070-a-1,00001070,1361,1,CC0,SOX5 High mobility group box domain domainome 1.0
+SPTAN1,urn:mavedb:00000412-0-1,00000412,1597,0,CC0,SPTAN1 combined scores
+SPTAN1,urn:mavedb:00000413-0-1,00000413,1319,0,CC0,SPTAN1 combined scores
+SPTAN1,urn:mavedb:00000414-0-1,00000414,1318,0,CC0,SPTAN1 (A10S) combined scores
+SPTAN1,urn:mavedb:00000415-0-1,00000415,1320,0,CC0,SPTAN1 (M24A) combined scores
+SPTAN1,urn:mavedb:00001075-a-1,00001075,1461,0,CC0,SPTAN1 EF-hand domain domainome 1.0
+SRY,urn:mavedb:00001082-a-1,00001082,1361,1,CC0,SRY High mobility group box domain domainome 1.0
+STK11,urn:mavedb:00001246-a-1,00001246,9072,1,CC0,Comprehensively Testing the Function of Missense Variation in the STK11 Tumour Suppressor
+SUOX,urn:mavedb:00001087-a-1,00001087,1481,1,CC0,SUOX Cytochrome b5-like heme/steroid binding domain domainome 1.0
+TJP2,urn:mavedb:00001105-a-1,00001105,1901,0,CC0,TJP2 PDZ domain domainome 1.0
+TJP2,urn:mavedb:00001106-a-1,00001106,1921,0,CC0,TJP2 PDZ domain domainome 1.0
+TP53,urn:mavedb:00000059-a-1,00000059,9273,1,CC0,p53 variant effect measured by cell growth
+TP53,urn:mavedb:00000068-0-1,00000068,8258,1,CC0,Combined score using three assays of TP53 activity that assess loss of function or dominant negative effect
+TP53,urn:mavedb:00001213-a-1,00001213,8052,1,CC0,"Deep mutational scan of human TP53 in HCT116 colorectal cancer cells covering Exons 5, 6, 7 and 8"
+TP53,urn:mavedb:00001234-0-1,00001234,2314,1,CC0,Median TP53 transcriptional activity scores
+TP53,urn:mavedb:00001277-a-1,00001277,8058,1,CC0,Scores from deep mutational scan of the p53 DBD
+TP63,urn:mavedb:00001112-a-1,00001112,1321,0,CC0,TP63 Sterile alpha motif domain domainome 1.0
+TPK1,urn:mavedb:00001251-a-1,00001251,9542,0,CC0,TPK1 DMS-TileSeq
+TSC2,urn:mavedb:00001201-a-1,00001201,208,1,CC0,TSC2 functional assay using prime editing in HAP1s
+TSC2,urn:mavedb:00001267-0-1,00001267,9253,1,CC0,TSC2 Combined Scores
+TSC2,urn:mavedb:00001267-0-3,00001267,9496,1,CC0,TSC2 Updated Combined Scores
+TYR,urn:mavedb:00001324-a-1,00001324,11109,1,CC0,TYR VAMP-seq abundance scores (two biological replicates)
+TYR,urn:mavedb:00001325-a-1,00001325,11109,1,CC0,TYR pigmentation-rescue function scores (two biological replicates)
+UBE3A,urn:mavedb:00001125-a-1,00001125,1141,1,CC0,"UBE3A Ubiquitin-protein ligase E3A, N-terminal zinc-binding domain domainome 1.0"
+USH1C,urn:mavedb:00001131-a-1,00001131,1781,1,CC0,USH1C PDZ domain domainome 1.0
+VCP,urn:mavedb:00001135-a-1,00001135,1621,1,CC0,"VCP CDC48, N-terminal subdomain domainome 1.0"
+VHL,urn:mavedb:00000675-a-1,00000675,2268,0,CC BY 4.0,Complete VHL SGE data
+WNK1,urn:mavedb:00001140-a-1,00001140,1761,1,CC0,"WNK1 Serine/threonine-protein kinase OSR1/WNK, CCT domain domainome 1.0"
+ZBTB24,urn:mavedb:00001156-a-1,00001156,441,0,CC0,ZBTB24 Zinc finger C2H2-type domain domainome 1.0
+ZBTB24,urn:mavedb:00001157-a-1,00001157,441,0,CC0,ZBTB24 Zinc finger C2H2-type domain domainome 1.0
+ZEB1,urn:mavedb:00001161-a-1,00001161,441,1,CC0,ZEB1 Zinc finger C2H2-type domain domainome 1.0
+ZFP57,urn:mavedb:00001173-a-1,00001173,441,1,CC0,ZFP57 Zinc finger C2H2-type domain domainome 1.0
+ZIC2,urn:mavedb:00001176-a-1,00001176,921,1,CC0,"ZIC2 ZIC protein, zinc finger domain domainome 1.0"
+ZIC3,urn:mavedb:00001177-a-1,00001177,441,0,CC0,ZIC3 Zinc finger C2H2-type domain domainome 1.0
+ZNF711,urn:mavedb:00001190-a-1,00001190,441,1,CC0,ZNF711 Zinc finger C2H2-type domain domainome 1.0

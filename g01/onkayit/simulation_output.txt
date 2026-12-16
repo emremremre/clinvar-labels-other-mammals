@@ -1,0 +1,151 @@
+600 made-up data sets per row. Worlds: (risk follows all or only third residues, odds ratio between 0 and 100 variable species, SD between genes, between batches of records, of the exposure effect between genes; laboratory: site effect in SD, SD of the exposure effect between genes)
+  standard: ('all', 2.5, 0.6, 0.5, 0.0, 0.5, 0.0)
+  harder: ('all', 4.0, 1.2, 1.0, 0.5, 1.0, 0.4)
+  third residues only: ('third', 2.5, 0.6, 0.5, 0.0, 0.5, 0.0)
+
+[standard] true OR 1.0, true laboratory shift 0.0 SD, harmless share of the exposed 0.0
+  H1: geometric mean OR 1.00; mean SE 0.108, empirical SD 0.113; CI above 1: 0.023 (cohort 1 0.02, cohort 2 0.04), below 1: 0.030; third-residue model: mean OR 1.23, CI above 1 0.54
+      EFFECT OF INTEREST EXCLUDED 0.95; LOWER 0.03; HIGHER 0.02
+  H3: mean -0.00 SD; mean SE 0.189, empirical SD 0.180; CI above 0: 0.013, below 0: 0.015; mean df 10.7; more normal-like scores shown 0.01
+      EFFECT OF INTEREST EXCLUDED 0.78; INCONCLUSIVE 0.20; LOWER 0.01; HIGHER 0.01
+  decision: AGAINST MISLABELLING 0.74; NO SINGLE CONCLUSION 0.23; LESS DAMAGE IN THE LABORATORY 0.01; LABELLING PRACTICE 0.01; LABELS FALL MORE OFTEN 0.01
+
+[standard] true OR 1.3, true laboratory shift 0.3 SD, harmless share of the exposed 0.0
+  H1: geometric mean OR 1.28; mean SE 0.105, empirical SD 0.105; CI above 1: 0.653 (cohort 1 0.56, cohort 2 0.18), below 1: 0.000; third-residue model: mean OR 1.58, CI above 1 0.99
+      HIGHER 0.65; EFFECT OF INTEREST EXCLUDED 0.34; INCONCLUSIVE 0.00
+  H3: mean +0.31 SD; mean SE 0.197, empirical SD 0.195; CI above 0: 0.267, below 0: 0.000; mean df 10.7; more normal-like scores shown 0.09
+      INCONCLUSIVE 0.52; HIGHER 0.27; EFFECT OF INTEREST EXCLUDED 0.21
+  decision: LABELS FALL MORE OFTEN 0.34; NO SINGLE CONCLUSION 0.18; WEAKER LABELS AND LESS DAMAGE 0.15; LABELLING PRACTICE 0.12; AGAINST MISLABELLING 0.09; LESS DAMAGE IN THE LABORATORY 0.08; SUPPORTS MISLABELLING OF A PART OF THE RECORDS 0.04
+
+[standard] true OR 1.5, true laboratory shift 0.5 SD, harmless share of the exposed 0.0
+  H1: geometric mean OR 1.48; mean SE 0.104, empirical SD 0.104; CI above 1: 0.970 (cohort 1 0.92, cohort 2 0.43), below 1: 0.000; third-residue model: mean OR 1.84, CI above 1 1.00
+      HIGHER 0.97; EFFECT OF INTEREST EXCLUDED 0.03
+  H3: mean +0.52 SD; mean SE 0.198, empirical SD 0.188; CI above 0: 0.672, below 0: 0.000; mean df 10.7; more normal-like scores shown 0.23
+      HIGHER 0.67; INCONCLUSIVE 0.30; EFFECT OF INTEREST EXCLUDED 0.02
+  decision: WEAKER LABELS AND LESS DAMAGE 0.45; LABELS FALL MORE OFTEN 0.29; SUPPORTS MISLABELLING OF A PART OF THE RECORDS 0.20; LABELLING PRACTICE 0.02; LESS DAMAGE IN THE LABORATORY 0.02; NO SINGLE CONCLUSION 0.01
+
+[standard] true OR 2.0, true laboratory shift 0.7 SD, harmless share of the exposed 0.0
+  H1: geometric mean OR 1.96; mean SE 0.103, empirical SD 0.104; CI above 1: 1.000 (cohort 1 1.00, cohort 2 0.90), below 1: 0.000; third-residue model: mean OR 2.43, CI above 1 1.00
+      HIGHER 1.00
+  H3: mean +0.75 SD; mean SE 0.201, empirical SD 0.207; CI above 0: 0.917, below 0: 0.000; mean df 10.7; more normal-like scores shown 0.46
+      HIGHER 0.92; INCONCLUSIVE 0.08; EFFECT OF INTEREST EXCLUDED 0.00
+  decision: WEAKER LABELS AND LESS DAMAGE 0.47; SUPPORTS MISLABELLING OF A PART OF THE RECORDS 0.45; LABELS FALL MORE OFTEN 0.08; LABELLING PRACTICE 0.00
+
+[standard] true OR 1.5, true laboratory shift 0.0 SD, harmless share of the exposed 0.0
+  H1: geometric mean OR 1.48; mean SE 0.103, empirical SD 0.096; CI above 1: 0.970 (cohort 1 0.93, cohort 2 0.47), below 1: 0.000; third-residue model: mean OR 1.84, CI above 1 1.00
+      HIGHER 0.97; EFFECT OF INTEREST EXCLUDED 0.03
+  H3: mean +0.01 SD; mean SE 0.187, empirical SD 0.184; CI above 0: 0.013, below 0: 0.012; mean df 10.7; more normal-like scores shown 0.01
+      EFFECT OF INTEREST EXCLUDED 0.75; INCONCLUSIVE 0.22; HIGHER 0.01; LOWER 0.01
+  decision: LABELLING PRACTICE 0.73; LABELS FALL MORE OFTEN 0.22; AGAINST MISLABELLING 0.03; NO SINGLE CONCLUSION 0.02; WEAKER LABELS AND LESS DAMAGE 0.01; SUPPORTS MISLABELLING OF A PART OF THE RECORDS 0.00
+
+[standard] true OR 1.75, true laboratory shift 0.0 SD, harmless share of the exposed 0.3
+  H1: geometric mean OR 1.72; mean SE 0.103, empirical SD 0.106; CI above 1: 0.998 (cohort 1 0.99, cohort 2 0.74), below 1: 0.000; third-residue model: mean OR 2.13, CI above 1 1.00
+      HIGHER 1.00; EFFECT OF INTEREST EXCLUDED 0.00
+  H3: mean +0.70 SD; mean SE 0.257, empirical SD 0.252; CI above 0: 0.680, below 0: 0.000; mean df 10.7; more normal-like scores shown 0.57
+      HIGHER 0.68; INCONCLUSIVE 0.32; EFFECT OF INTEREST EXCLUDED 0.01
+  decision: SUPPORTS MISLABELLING OF A PART OF THE RECORDS 0.48; LABELS FALL MORE OFTEN 0.31; WEAKER LABELS AND LESS DAMAGE 0.20; LABELLING PRACTICE 0.01; NO SINGLE CONCLUSION 0.00
+
+[standard] true OR 2.5, true laboratory shift 0.0 SD, harmless share of the exposed 0.5
+  H1: geometric mean OR 2.41; mean SE 0.103, empirical SD 0.102; CI above 1: 1.000 (cohort 1 1.00, cohort 2 0.99), below 1: 0.000; third-residue model: mean OR 2.99, CI above 1 1.00
+      HIGHER 1.00
+  H3: mean +1.20 SD; mean SE 0.265, empirical SD 0.288; CI above 0: 0.985, below 0: 0.000; mean df 10.7; more normal-like scores shown 0.94
+      HIGHER 0.98; INCONCLUSIVE 0.01
+  decision: SUPPORTS MISLABELLING OF A PART OF THE RECORDS 0.94; WEAKER LABELS AND LESS DAMAGE 0.05; LABELS FALL MORE OFTEN 0.01
+
+[harder] true OR 1.0, true laboratory shift 0.0 SD, harmless share of the exposed 0.0
+  H1: geometric mean OR 1.01; mean SE 0.119, empirical SD 0.117; CI above 1: 0.023 (cohort 1 0.03, cohort 2 0.03), below 1: 0.020; third-residue model: mean OR 1.36, CI above 1 0.77
+      EFFECT OF INTEREST EXCLUDED 0.93; INCONCLUSIVE 0.03; HIGHER 0.02; LOWER 0.02
+  H3: mean -0.00 SD; mean SE 0.232, empirical SD 0.221; CI above 0: 0.015, below 0: 0.027; mean df 10.7; more normal-like scores shown 0.02
+      EFFECT OF INTEREST EXCLUDED 0.63; INCONCLUSIVE 0.33; LOWER 0.03; HIGHER 0.01
+  decision: AGAINST MISLABELLING 0.59; NO SINGLE CONCLUSION 0.37; LABELLING PRACTICE 0.02; LESS DAMAGE IN THE LABORATORY 0.01; LABELS FALL MORE OFTEN 0.01
+
+[harder] true OR 1.3, true laboratory shift 0.3 SD, harmless share of the exposed 0.0
+  H1: geometric mean OR 1.29; mean SE 0.117, empirical SD 0.120; CI above 1: 0.583 (cohort 1 0.50, cohort 2 0.20), below 1: 0.000; third-residue model: mean OR 1.74, CI above 1 1.00
+      HIGHER 0.58; EFFECT OF INTEREST EXCLUDED 0.35; INCONCLUSIVE 0.07
+  H3: mean +0.31 SD; mean SE 0.232, empirical SD 0.224; CI above 0: 0.205, below 0: 0.000; mean df 10.7; more normal-like scores shown 0.11
+      INCONCLUSIVE 0.61; HIGHER 0.20; EFFECT OF INTEREST EXCLUDED 0.18
+  decision: LABELS FALL MORE OFTEN 0.36; NO SINGLE CONCLUSION 0.26; LABELLING PRACTICE 0.10; WEAKER LABELS AND LESS DAMAGE 0.08; LESS DAMAGE IN THE LABORATORY 0.08; AGAINST MISLABELLING 0.08; SUPPORTS MISLABELLING OF A PART OF THE RECORDS 0.04
+
+[harder] true OR 1.5, true laboratory shift 0.5 SD, harmless share of the exposed 0.0
+  H1: geometric mean OR 1.45; mean SE 0.117, empirical SD 0.122; CI above 1: 0.873 (cohort 1 0.77, cohort 2 0.36), below 1: 0.000; third-residue model: mean OR 1.95, CI above 1 1.00
+      HIGHER 0.87; EFFECT OF INTEREST EXCLUDED 0.09; INCONCLUSIVE 0.04
+  H3: mean +0.52 SD; mean SE 0.233, empirical SD 0.221; CI above 0: 0.517, below 0: 0.000; mean df 10.7; more normal-like scores shown 0.27
+      HIGHER 0.52; INCONCLUSIVE 0.45; EFFECT OF INTEREST EXCLUDED 0.03
+  decision: LABELS FALL MORE OFTEN 0.40; WEAKER LABELS AND LESS DAMAGE 0.25; SUPPORTS MISLABELLING OF A PART OF THE RECORDS 0.20; LESS DAMAGE IN THE LABORATORY 0.07; NO SINGLE CONCLUSION 0.06; LABELLING PRACTICE 0.03; AGAINST MISLABELLING 0.00
+
+[harder] true OR 2.0, true laboratory shift 0.7 SD, harmless share of the exposed 0.0
+  H1: geometric mean OR 1.86; mean SE 0.116, empirical SD 0.120; CI above 1: 1.000 (cohort 1 1.00, cohort 2 0.76), below 1: 0.000; third-residue model: mean OR 2.50, CI above 1 1.00
+      HIGHER 1.00
+  H3: mean +0.72 SD; mean SE 0.232, empirical SD 0.232; CI above 0: 0.795, below 0: 0.000; mean df 10.7; more normal-like scores shown 0.45
+      HIGHER 0.80; INCONCLUSIVE 0.20; EFFECT OF INTEREST EXCLUDED 0.01
+  decision: SUPPORTS MISLABELLING OF A PART OF THE RECORDS 0.44; WEAKER LABELS AND LESS DAMAGE 0.36; LABELS FALL MORE OFTEN 0.20; LABELLING PRACTICE 0.01
+
+[harder] true OR 1.5, true laboratory shift 0.0 SD, harmless share of the exposed 0.0
+  H1: geometric mean OR 1.46; mean SE 0.117, empirical SD 0.115; CI above 1: 0.902 (cohort 1 0.81, cohort 2 0.38), below 1: 0.000; third-residue model: mean OR 1.96, CI above 1 1.00
+      HIGHER 0.90; EFFECT OF INTEREST EXCLUDED 0.07; INCONCLUSIVE 0.03
+  H3: mean +0.03 SD; mean SE 0.229, empirical SD 0.239; CI above 0: 0.032, below 0: 0.028; mean df 10.7; more normal-like scores shown 0.04
+      EFFECT OF INTEREST EXCLUDED 0.58; INCONCLUSIVE 0.36; HIGHER 0.03; LOWER 0.03
+  decision: LABELLING PRACTICE 0.53; LABELS FALL MORE OFTEN 0.32; NO SINGLE CONCLUSION 0.09; AGAINST MISLABELLING 0.04; WEAKER LABELS AND LESS DAMAGE 0.02; SUPPORTS MISLABELLING OF A PART OF THE RECORDS 0.01
+
+[harder] true OR 1.75, true laboratory shift 0.0 SD, harmless share of the exposed 0.3
+  H1: geometric mean OR 1.65; mean SE 0.116, empirical SD 0.122; CI above 1: 0.990 (cohort 1 0.94, cohort 2 0.62), below 1: 0.000; third-residue model: mean OR 2.22, CI above 1 1.00
+      HIGHER 0.99; EFFECT OF INTEREST EXCLUDED 0.01
+  H3: mean +0.61 SD; mean SE 0.257, empirical SD 0.249; CI above 0: 0.548, below 0: 0.000; mean df 10.7; more normal-like scores shown 0.44
+      HIGHER 0.55; INCONCLUSIVE 0.44; EFFECT OF INTEREST EXCLUDED 0.01
+  decision: LABELS FALL MORE OFTEN 0.43; SUPPORTS MISLABELLING OF A PART OF THE RECORDS 0.35; WEAKER LABELS AND LESS DAMAGE 0.20; LABELLING PRACTICE 0.01; NO SINGLE CONCLUSION 0.01
+
+[harder] true OR 2.5, true laboratory shift 0.0 SD, harmless share of the exposed 0.5
+  H1: geometric mean OR 2.24; mean SE 0.117, empirical SD 0.118; CI above 1: 1.000 (cohort 1 1.00, cohort 2 0.94), below 1: 0.000; third-residue model: mean OR 3.02, CI above 1 1.00
+      HIGHER 1.00
+  H3: mean +1.01 SD; mean SE 0.268, empirical SD 0.267; CI above 0: 0.910, below 0: 0.000; mean df 10.7; more normal-like scores shown 0.83
+      HIGHER 0.91; INCONCLUSIVE 0.09
+  decision: SUPPORTS MISLABELLING OF A PART OF THE RECORDS 0.79; WEAKER LABELS AND LESS DAMAGE 0.12; LABELS FALL MORE OFTEN 0.09
+
+[third residues only] true OR 1.0, true laboratory shift 0.0 SD, harmless share of the exposed 0.0
+  H1: geometric mean OR 0.83; mean SE 0.110, empirical SD 0.111; CI above 1: 0.000 (cohort 1 0.00, cohort 2 0.00), below 1: 0.415; third-residue model: mean OR 1.00, CI above 1 0.03
+      EFFECT OF INTEREST EXCLUDED 0.58; LOWER 0.41
+  H3: mean -0.13 SD; mean SE 0.185, empirical SD 0.175; CI above 0: 0.002, below 0: 0.072; mean df 10.7; more normal-like scores shown 0.00
+      EFFECT OF INTEREST EXCLUDED 0.85; INCONCLUSIVE 0.07; LOWER 0.07; HIGHER 0.00
+  decision: AGAINST MISLABELLING 0.51; NO SINGLE CONCLUSION 0.49; LESS DAMAGE IN THE LABORATORY 0.00
+
+[third residues only] true OR 1.3, true laboratory shift 0.3 SD, harmless share of the exposed 0.0
+  H1: geometric mean OR 1.07; mean SE 0.107, empirical SD 0.106; CI above 1: 0.098 (cohort 1 0.08, cohort 2 0.05), below 1: 0.002; third-residue model: mean OR 1.29, CI above 1 0.70
+      EFFECT OF INTEREST EXCLUDED 0.90; HIGHER 0.10; INCONCLUSIVE 0.01; LOWER 0.00
+  H3: mean +0.20 SD; mean SE 0.194, empirical SD 0.182; CI above 0: 0.098, below 0: 0.000; mean df 10.7; more normal-like scores shown 0.04
+      INCONCLUSIVE 0.48; EFFECT OF INTEREST EXCLUDED 0.42; HIGHER 0.10
+  decision: NO SINGLE CONCLUSION 0.43; AGAINST MISLABELLING 0.38; LESS DAMAGE IN THE LABORATORY 0.10; LABELS FALL MORE OFTEN 0.05; LABELLING PRACTICE 0.04; WEAKER LABELS AND LESS DAMAGE 0.00
+
+[third residues only] true OR 1.5, true laboratory shift 0.5 SD, harmless share of the exposed 0.0
+  H1: geometric mean OR 1.22; mean SE 0.105, empirical SD 0.106; CI above 1: 0.480 (cohort 1 0.37, cohort 2 0.17), below 1: 0.000; third-residue model: mean OR 1.48, CI above 1 0.96
+      EFFECT OF INTEREST EXCLUDED 0.52; HIGHER 0.48; INCONCLUSIVE 0.00
+  H3: mean +0.39 SD; mean SE 0.199, empirical SD 0.181; CI above 0: 0.368, below 0: 0.000; mean df 10.7; more normal-like scores shown 0.13
+      INCONCLUSIVE 0.53; HIGHER 0.37; EFFECT OF INTEREST EXCLUDED 0.10
+  decision: NO SINGLE CONCLUSION 0.27; LABELS FALL MORE OFTEN 0.27; LESS DAMAGE IN THE LABORATORY 0.20; WEAKER LABELS AND LESS DAMAGE 0.13; AGAINST MISLABELLING 0.05; LABELLING PRACTICE 0.05; SUPPORTS MISLABELLING OF A PART OF THE RECORDS 0.04
+
+[third residues only] true OR 2.0, true laboratory shift 0.7 SD, harmless share of the exposed 0.0
+  H1: geometric mean OR 1.61; mean SE 0.103, empirical SD 0.102; CI above 1: 0.997 (cohort 1 0.98, cohort 2 0.58), below 1: 0.000; third-residue model: mean OR 1.96, CI above 1 1.00
+      HIGHER 1.00; EFFECT OF INTEREST EXCLUDED 0.00
+  H3: mean +0.61 SD; mean SE 0.198, empirical SD 0.190; CI above 0: 0.830, below 0: 0.000; mean df 10.7; more normal-like scores shown 0.33
+      HIGHER 0.83; INCONCLUSIVE 0.16; EFFECT OF INTEREST EXCLUDED 0.01
+  decision: WEAKER LABELS AND LESS DAMAGE 0.52; SUPPORTS MISLABELLING OF A PART OF THE RECORDS 0.30; LABELS FALL MORE OFTEN 0.16; LABELLING PRACTICE 0.01; LESS DAMAGE IN THE LABORATORY 0.00; NO SINGLE CONCLUSION 0.00
+
+[third residues only] true OR 1.5, true laboratory shift 0.0 SD, harmless share of the exposed 0.0
+  H1: geometric mean OR 1.22; mean SE 0.105, empirical SD 0.109; CI above 1: 0.472 (cohort 1 0.39, cohort 2 0.15), below 1: 0.002; third-residue model: mean OR 1.48, CI above 1 0.97
+      EFFECT OF INTEREST EXCLUDED 0.53; HIGHER 0.47; LOWER 0.00; INCONCLUSIVE 0.00
+  H3: mean -0.11 SD; mean SE 0.187, empirical SD 0.191; CI above 0: 0.003, below 0: 0.072; mean df 10.7; more normal-like scores shown 0.00
+      EFFECT OF INTEREST EXCLUDED 0.82; INCONCLUSIVE 0.10; LOWER 0.07; HIGHER 0.00
+  decision: AGAINST MISLABELLING 0.43; LABELLING PRACTICE 0.39; NO SINGLE CONCLUSION 0.13; LABELS FALL MORE OFTEN 0.05; LESS DAMAGE IN THE LABORATORY 0.00; WEAKER LABELS AND LESS DAMAGE 0.00
+
+[third residues only] true OR 1.75, true laboratory shift 0.0 SD, harmless share of the exposed 0.3
+  H1: geometric mean OR 1.41; mean SE 0.104, empirical SD 0.103; CI above 1: 0.910 (cohort 1 0.82, cohort 2 0.35), below 1: 0.000; third-residue model: mean OR 1.70, CI above 1 1.00
+      HIGHER 0.91; EFFECT OF INTEREST EXCLUDED 0.09; INCONCLUSIVE 0.00
+  H3: mean +0.62 SD; mean SE 0.258, empirical SD 0.264; CI above 0: 0.580, below 0: 0.000; mean df 10.7; more normal-like scores shown 0.53
+      HIGHER 0.58; INCONCLUSIVE 0.40; EFFECT OF INTEREST EXCLUDED 0.02
+  decision: LABELS FALL MORE OFTEN 0.36; SUPPORTS MISLABELLING OF A PART OF THE RECORDS 0.36; WEAKER LABELS AND LESS DAMAGE 0.17; LESS DAMAGE IN THE LABORATORY 0.05; NO SINGLE CONCLUSION 0.04; LABELLING PRACTICE 0.02
+
+[third residues only] true OR 2.5, true laboratory shift 0.0 SD, harmless share of the exposed 0.5
+  H1: geometric mean OR 2.00; mean SE 0.103, empirical SD 0.104; CI above 1: 1.000 (cohort 1 1.00, cohort 2 0.90), below 1: 0.000; third-residue model: mean OR 2.43, CI above 1 1.00
+      HIGHER 1.00
+  H3: mean +1.13 SD; mean SE 0.277, empirical SD 0.283; CI above 0: 0.970, below 0: 0.000; mean df 10.7; more normal-like scores shown 0.92
+      HIGHER 0.97; INCONCLUSIVE 0.03
+  decision: SUPPORTS MISLABELLING OF A PART OF THE RECORDS 0.91; WEAKER LABELS AND LESS DAMAGE 0.07; LABELS FALL MORE OFTEN 0.03

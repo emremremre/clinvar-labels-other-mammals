@@ -1,0 +1,2 @@
+genes with 25 or fewer records: extended Mantel-Haenszel 0.688 0.163 | conditional maximum likelihood 0.664 0.157
+all genes: robust SE 0.1052 | 200-block gene jackknife SE 0.1054

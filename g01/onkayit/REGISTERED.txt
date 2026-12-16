@@ -1,0 +1,4 @@
+Public registration: https://osf.io/ujcxy
+Registered: 2026-12-15T06:38:13Z (public, accepted; seen public without login at 2026-12-15T06:44:27Z)
+Submitted from Emre Oktem's OSF account by Claude at his request; he approved it himself by e-mail.
+Both files on OSF were downloaded without login and their SHA-256 values match this folder. Checked before the follow-up labels were downloaded and before the real analysis.
